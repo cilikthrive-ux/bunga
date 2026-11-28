@@ -19,7 +19,8 @@ the "Pick up here" section after each finished task.
 | `faq.html` | Default FAQ (uses settings tab prices/date) or Sheet `faq` tab |
 | `terms.html` | Before you buy / Terms & Care (decorative mood lamp disclaimer) |
 | `testimoni/` | Reviews: 4 built-in WhatsApp testimonials or Sheet `testimoni` tab |
-| `orders/` | Nadia's order app (Home Screen) |
+| `orders/` | Home Screen page that still opens the old order app in Claude (switch it once Nadia has moved) |
+| `nuha-app/` | **Nuha Orders** PWA on Cloudflare (`nuhaorders.pages.dev`): order app moved out of Claude, D1 sync, see its README |
 | `orders-sheet/` | Apps Script that saves each website order to the "Precious Nuha Orders" Sheet |
 
 ## Data (Google Sheet `1-wnqefDebKtjV0jvCL7RW9KRSHVJ_56WMuBDDaMshDk`, shared view-only)
@@ -50,11 +51,17 @@ the "Pick up here" section after each finished task.
 - Colours: cream #F8F3EA, blush #EACFD0, sage #BBC9B2, lilac #D9CDE5, rosewood #A77F76, moss #687C62 (buttons).
 - Fonts: Cormorant Garamond (titles), DM Sans (body), Pinyon Script (rare handwritten notes).
 - Decorations: tiny flower mark (logo), butterflies `#bf` symbol by titles, `sprig.svg` divider, arch photo frames.
-- Collections: Lily Garden, Dreamy Blooms, Rose Atelier, Bespoke Garden (custom). No sunflower lamps yet.
+- Collections: Lily Garden, Dreamy Blooms, Rose Atelier, Sunshine (sunflower, catalogue only), Bespoke Garden (custom).
 - Nav: Home, The Flower Garden, Custom Orders, Our Story, Love Notes, FAQ. Header markup is built by a
   script, so change it in every page (index, catalogue, faq, terms, testimoni) together.
 
 ## Pick up here
+- Order app moved to Cloudflare: https://nuhaorders.pages.dev (`nuha-app/`, project `nuhaorders`, root dir
+  `nuha-app`, D1 `mikaskitchen-sync` shared because the account hit the 10-database limit). Nadia's data
+  (51 orders, 18 products, 7 receipts) exported to a backup file for her to Import; old Claude app unchanged.
+  Next: Nadia imports + turns on sync, then point `orders/` Home Screen page to the new app.
+- Cloudflare Pages copy: https://preciousnuha.pages.dev (project `preciousnuha`, account cilikthrive, Git-linked to
+  `main`, auto-deploys on merge). preciousnuha.com stays on GitHub Pages.
 - Done: Enchanted Garden phase 1 (theme in `assets/garden.css`, new home, header + menu, catalogue collections).
 - Terms page and order-form agreement are short (decorative lamp, no refund after payment, 24h unboxing-video claim). Still confirm with Nadia.
 - Brief's next steps not built: PN monogram logo, product detail pages (Bloom No. 001 style), 15-page PDF

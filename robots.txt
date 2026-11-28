@@ -3,6 +3,7 @@ Allow: /
 Disallow: /marketing/
 Disallow: /template/
 Disallow: /demo/
+Disallow: /nuha-app/
 Disallow: /CLAUDE.md
 Disallow: /orders/
 
