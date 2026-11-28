@@ -1,0 +1,2526 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#fff8ea">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Nuha Orders"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Precious Nuha</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Layout: Nuha Precious Bloom. Cream paper, dusty-rose ink, sage leaves; one rose accent per screen. */
+  --bg: #fff8ea; --card: #fffdf8; --cream: #fffaf2; --cream-2: #fbefd6;
+  --pink: #c27c88; --pink-dark: #a05c69; --pink-soft: #fbe4e6;
+  --brown: #5a4446; --brown-2: #6f5557; --muted: #8d7a7b; --line: #f1dcd8;
+  --yellow: #d9a441; --green: #7d846b; --red: #c25b5b; --grey: #8b8f9c; --lilac: #7d846b;
+  --shadow: 0 8px 22px rgba(160, 92, 105, 0.09);
+  --surface: #fffdf8; --on-accent: #ffffff;
+  --topbar: rgba(255, 253, 248, 0.92); --scrim: rgba(90, 68, 70, .38); --modal: #fffcf5;
+  --toast-bg: #5a4446; --petal-faint: rgba(194, 124, 136, .07); --wall-veil: rgba(255, 248, 234, .80); --glow: rgba(217, 164, 65, .28);
+  --chart-a1: #dba3ad; --chart-a2: #c27c88; --chart-b1: #a9ae98; --chart-b2: #7d846b;
+  --st-new-bg: #fbe4e6; --st-new-fg: #a05c69;
+  --st-bake-bg: #f3efe2; --st-bake-fg: #6b5a2e;
+  --st-ready-bg: #e9ecdf; --st-ready-fg: #555c45;
+  --st-post-bg: #e6eef3; --st-post-fg: #46657a;
+  --st-done-bg: #efeae7; --st-done-fg: #6e6264;
+  --st-cancel-bg: #f6e3e3; --st-cancel-fg: #a3505f;
+  --danger-bg: #fbe3e3; --danger-fg: #a8444f;
+  --radius: 22px;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Nunito", system-ui, sans-serif;
+  --font-script: "Great Vibes", "Cormorant Garamond", cursive;
+  --bloom: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill-rule='evenodd' d='M20 1a8 8 0 0 1 7.6 10.5A8 8 0 1 1 32.3 26a8 8 0 1 1-12.3 9 8 8 0 1 1-12.3-9 8 8 0 1 1 4.7-14.5A8 8 0 0 1 20 1zm0 15a4 4 0 1 0 0 8 4 4 0 0 0 0-8z'/%3E%3C/svg%3E");
+  --garden: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260' viewBox='0 0 260 260'%3E%3Cg%3E%3Cpath id='b' d='M20 1a8 8 0 0 1 7.6 10.5A8 8 0 1 1 32.3 26a8 8 0 1 1-12.3 9 8 8 0 1 1-12.3-9 8 8 0 1 1 4.7-14.5A8 8 0 0 1 20 1z'/%3E%3Cuse href='%23b' transform='translate(150 40) scale(.6)'/%3E%3Cuse href='%23b' transform='translate(70 150) scale(1.1)'/%3E%3Cuse href='%23b' transform='translate(200 190) scale(.5)'/%3E%3Ccircle cx='120' cy='110' r='3'/%3E%3Ccircle cx='230' cy='100' r='2.5'/%3E%3Ccircle cx='30' cy='230' r='2.5'/%3E%3C/g%3E%3C/svg%3E");
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+  --bg: #221a1b; --card: #2d2425; --cream: #372c2d; --cream-2: #413334;
+  --pink: #d896a1; --pink-dark: #f0bcc4; --pink-soft: #4a3135;
+  --brown: #f7ece6; --brown-2: #e6d2cc; --muted: #b9a2a2; --line: #4a3a3b;
+  --yellow: #e6bb63; --green: #aab297; --red: #ec8f8f; --lilac: #aab297;
+  --shadow: 0 8px 22px rgba(0, 0, 0, .35); --surface: #2a2122; --on-accent: #ffffff;
+  --topbar: rgba(34, 26, 27, .92); --scrim: rgba(0, 0, 0, .55); --modal: #2a2122;
+  --toast-bg: #f7ece6; --petal-faint: rgba(240, 188, 196, .05); --wall-veil: rgba(34, 26, 27, .84); --glow: rgba(230, 187, 99, .16);
+  --chart-a1: #f0bcc4; --chart-a2: #d896a1; --chart-b1: #c6cbb6; --chart-b2: #aab297;
+  --st-new-bg: #4a3135; --st-new-fg: #f0bcc4; --st-bake-bg: #3f3826; --st-bake-fg: #e8d39a;
+  --st-ready-bg: #353a2c; --st-ready-fg: #c9d0b4; --st-post-bg: #2a3640; --st-post-fg: #a9c7da;
+  --st-done-bg: #3a3233; --st-done-fg: #cbbcbd;
+  --st-cancel-bg: #472a2f; --st-cancel-fg: #f0a3ae; --danger-bg: #4d2229; --danger-fg: #f6a5b0;
+  color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #221a1b; --card: #2d2425; --cream: #372c2d; --cream-2: #413334;
+  --pink: #d896a1; --pink-dark: #f0bcc4; --pink-soft: #4a3135;
+  --brown: #f7ece6; --brown-2: #e6d2cc; --muted: #b9a2a2; --line: #4a3a3b;
+  --yellow: #e6bb63; --green: #aab297; --red: #ec8f8f; --lilac: #aab297;
+  --shadow: 0 8px 22px rgba(0, 0, 0, .35); --surface: #2a2122; --on-accent: #ffffff;
+  --topbar: rgba(34, 26, 27, .92); --scrim: rgba(0, 0, 0, .55); --modal: #2a2122;
+  --toast-bg: #f7ece6; --petal-faint: rgba(240, 188, 196, .05); --wall-veil: rgba(34, 26, 27, .84); --glow: rgba(230, 187, 99, .16);
+  --chart-a1: #f0bcc4; --chart-a2: #d896a1; --chart-b1: #c6cbb6; --chart-b2: #aab297;
+  --st-new-bg: #4a3135; --st-new-fg: #f0bcc4; --st-bake-bg: #3f3826; --st-bake-fg: #e8d39a;
+  --st-ready-bg: #353a2c; --st-ready-fg: #c9d0b4; --st-post-bg: #2a3640; --st-post-fg: #a9c7da;
+  --st-done-bg: #3a3233; --st-done-fg: #cbbcbd;
+  --st-cancel-bg: #472a2f; --st-cancel-fg: #f0a3ae; --danger-bg: #4d2229; --danger-fg: #f6a5b0;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { margin: 0; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--card); }
+body {
+  font-family: var(--font-body);
+  font-weight: 500;
+  background: var(--bg);
+  color: var(--brown);
+  min-height: 100vh;
+  -webkit-tap-highlight-color: transparent;
+}
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing: .01em; margin: 0; text-wrap: balance; }
+.brand { font-family: var(--font-script); font-weight: 400; margin: 0; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+.muted { color: var(--muted); }
+a { color: var(--pink-dark); }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--pink); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+/* ---------- top bar & drawer ---------- */
+.topbar {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20;
+  display: flex; align-items: center; gap: 14px;
+  padding-block: 12px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  background: var(--topbar);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+.icon-btn {
+  width: 46px; height: 46px; border-radius: 14px;
+  border: 1px solid var(--line); background: var(--cream);
+  display: grid; place-items: center; color: var(--brown);
+}
+.brand { font-size: 1.9rem; color: var(--pink-dark); display: flex; align-items: center; gap: 8px; line-height: 1; }
+.brand.big { font-size: 2rem; }
+
+.scrim {
+  position: fixed; inset: 0; background: var(--scrim);
+  opacity: 0; pointer-events: none; transition: opacity .2s; z-index: 40;
+}
+.scrim.open { opacity: 1; pointer-events: auto; }
+.drawer {
+  position: fixed; top: 0; bottom: 0; left: 0; width: min(300px, 82vw);
+  background: var(--card); z-index: 50;
+  transform: translateX(-100%); transition: transform .25s ease;
+  padding: calc(env(safe-area-inset-top, 0px) + 24px) 14px calc(env(safe-area-inset-bottom, 0px) + 24px) max(14px, env(safe-area-inset-left, 0px));
+  display: flex; flex-direction: column; gap: 4px;
+  box-shadow: 8px 0 30px rgba(92, 58, 46, .15);
+}
+.drawer.open { transform: none; }
+.drawer-head { padding: 0 10px 18px; border-bottom: 1px solid var(--line); margin-bottom: 10px; }
+.drawer a {
+  text-decoration: none; color: var(--brown); font-weight: 700;
+  padding: 13px 14px; border-radius: 14px;
+}
+.drawer a.active { background: var(--pink-soft); color: var(--pink-dark); }
+
+/* ---------- layout ---------- */
+main { padding-block: 20px calc(env(safe-area-inset-bottom) + 40px); padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); max-width: 1000px; margin: 0 auto; }
+.page-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 18px; }
+.page-head h1 { font-size: 1.9rem; line-height: 1.1; }
+.page-head p { margin: 4px 0 0; color: var(--muted); }
+
+.card {
+  background: var(--card); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 18px;
+}
+.card + .card, .stack > * + * { margin-top: 16px; }
+.card h3 { font-size: 1.25rem; }
+
+.btn {
+  border: 0; border-radius: 18px; padding: 12px 18px; font-weight: 800;
+  background: var(--cream-2); color: var(--brown);
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  white-space: nowrap;
+}
+.btn.primary { background: var(--pink); color: var(--on-accent); box-shadow: 0 6px 14px rgba(224, 113, 156, .35); }
+.btn.primary:active { background: var(--pink-dark); }
+.btn.danger { background: var(--danger-bg); color: var(--danger-fg); }
+.btn.small { padding: 8px 12px; border-radius: 12px; font-size: .9rem; }
+.btn.block { width: 100%; }
+
+/* ---------- stats ---------- */
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 16px; }
+.stat {
+  background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow);
+  padding: 16px 16px 16px 20px; position: relative; overflow: hidden; min-width: 0;
+}
+.stat::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--c, var(--pink)); }
+.stat .label { font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 800; }
+.stat .value { font-family: var(--font-display); font-variant-numeric: tabular-nums; font-size: 1.6rem; font-weight: 800; margin: 4px 0 2px; overflow-wrap: anywhere; }
+.stat .sub { font-size: .9rem; font-weight: 700; color: var(--brown-2); }
+.stat .sub.warn { color: var(--red); }
+
+/* ---------- reminders ---------- */
+.row-between { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.badge {
+  background: var(--pink); color: var(--on-accent); border-radius: 999px;
+  padding: 2px 11px; font-weight: 800; font-size: .85rem;
+}
+.hscroll { display: flex; gap: 12px; overflow-x: auto; padding: 14px 2px 4px; scroll-snap-type: x mandatory; }
+.hscroll::-webkit-scrollbar { display: none; }
+.remind {
+  flex: 0 0 160px; scroll-snap-align: start;
+  background: var(--cream); border: 1px solid var(--line); border-radius: 18px; padding: 12px 14px;
+  text-align: left;
+}
+.remind .d { color: var(--pink); font-weight: 800; font-size: .85rem; }
+.remind .n { font-weight: 800; font-size: 1.1rem; margin: 2px 0; }
+.remind .m { color: var(--muted); font-size: .88rem; }
+.empty { color: var(--muted); text-align: center; padding: 24px 8px; }
+
+/* ---------- chart ---------- */
+.chart { width: 100%; height: auto; display: block; margin-top: 12px; }
+.chart text { font-family: var(--font-body); font-size: 12px; fill: var(--muted); font-weight: 700; }
+.legend { display: flex; gap: 18px; margin-top: 8px; font-weight: 700; font-size: .9rem; color: var(--brown-2); }
+.legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--c); margin-right: 6px; }
+
+/* ---------- tabs ---------- */
+.tabs {
+  display: flex; gap: 4px; background: var(--cream-2); border-radius: 18px; padding: 5px;
+  overflow-x: auto; margin-bottom: 14px;
+}
+.tabs::-webkit-scrollbar { display: none; }
+.tabs button {
+  border: 0; background: none; padding: 9px 14px; border-radius: 14px;
+  font-weight: 800; color: var(--brown-2); white-space: nowrap;
+}
+.tabs button.on { background: var(--pink); color: var(--on-accent); }
+
+.search {
+  width: 100%; border: 1px solid var(--line); background: var(--card);
+  border-radius: 16px; padding: 12px 14px; margin-bottom: 14px;
+}
+
+/* ---------- list rows (mobile-friendly instead of wide tables) ---------- */
+.list { display: flex; flex-direction: column; gap: 10px; }
+.item {
+  background: var(--card); border-radius: 18px; box-shadow: var(--shadow);
+  padding: 14px 16px; display: grid; grid-template-columns: 1fr auto; gap: 4px 12px;
+  border: 0; text-align: left; width: 100%;
+}
+.item .code { font-size: .8rem; font-weight: 800; color: var(--muted); }
+.item .title { font-weight: 800; font-size: 1.05rem; }
+.item .meta { color: var(--muted); font-size: .88rem; }
+.item .right { text-align: right; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+.item .amt { font-weight: 800; }
+.item.low { box-shadow: inset 4px 0 0 var(--red), var(--shadow); }
+
+.pill {
+  display: inline-block; padding: 3px 10px; border-radius: 999px;
+  font-size: .78rem; font-weight: 800; background: var(--bg-c); color: var(--fg-c);
+}
+.st-New { --bg-c: var(--st-new-bg); --fg-c: var(--st-new-fg); }
+.st-Making { --bg-c: var(--st-bake-bg); --fg-c: var(--st-bake-fg); }
+.st-Ready { --bg-c: var(--st-ready-bg); --fg-c: var(--st-ready-fg); }
+.st-Posted { --bg-c: var(--st-post-bg); --fg-c: var(--st-post-fg); }
+.st-Completed { --bg-c: var(--st-done-bg); --fg-c: var(--st-done-fg); }
+.st-Cancelled { --bg-c: var(--st-cancel-bg); --fg-c: var(--st-cancel-fg); text-decoration: line-through; }
+.pay-Paid { --bg-c: var(--st-ready-bg); --fg-c: var(--st-ready-fg); }
+.pay-Unpaid { --bg-c: var(--danger-bg); --fg-c: var(--danger-fg); }
+.pay-Deposit { --bg-c: var(--st-bake-bg); --fg-c: var(--st-bake-fg); }
+
+/* ---------- calendar ---------- */
+.cal-nav { display: flex; align-items: center; gap: 8px; margin-bottom: 14px; }
+.cal-nav .month { flex: 1; text-align: center; font-weight: 800; font-size: 1.15rem; }
+.cal-nav .btn { padding: 10px 14px; background: var(--card); }
+.cal-nav .today { background: var(--cream-2); }
+.cal-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+.cal-dow { text-align: center; font-size: .72rem; font-weight: 800; color: var(--muted); padding: 4px 0 6px; }
+.cal-cell {
+  min-height: 64px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--brown);
+  padding: 4px 3px; display: flex; flex-direction: column; gap: 2px; min-width: 0; text-align: left;
+}
+.cal-cell.blank { border: 0; background: none; }
+.cal-cell.is-today { border: 2px solid var(--pink); }
+.cal-cell.sel { background: var(--pink-soft); }
+.cal-cell .dn { font-weight: 800; font-size: .85rem; padding-left: 2px; }
+.cal-cell.is-today .dn { color: var(--pink); }
+.cal-chip {
+  font-size: .66rem; font-weight: 800; border-radius: 6px; padding: 1px 4px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  background: var(--bg-c); color: var(--fg-c);
+}
+.cal-more { font-size: .64rem; color: var(--muted); font-weight: 700; padding-left: 2px; }
+.day-list h3 { margin-bottom: 10px; }
+
+/* ---------- modal & forms ---------- */
+.modal-wrap {
+  position: fixed; inset: 0; z-index: 60; background: var(--scrim);
+  display: flex; align-items: flex-end; justify-content: center;
+}
+.modal-wrap[hidden] { display: none; }
+.modal {
+  background: var(--modal); width: 100%; max-width: 560px; max-height: 92vh; overflow-y: auto;
+  border-radius: 28px 28px 0 0; padding: 22px max(18px, env(safe-area-inset-right, 0px)) calc(env(safe-area-inset-bottom) + 22px) max(18px, env(safe-area-inset-left, 0px));
+  animation: up .22s ease;
+}
+@keyframes up { from { transform: translateY(40px); opacity: 0; } }
+@media (min-width: 700px) {
+  .modal-wrap { align-items: center; }
+  .modal { border-radius: 28px; }
+}
+.modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+.modal-head h2 { font-size: 1.6rem; }
+.close-btn { width: 40px; height: 40px; border-radius: 50%; border: 0; background: var(--cream-2); color: var(--brown); font-weight: 800; }
+
+.field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; min-width: 0; }
+.field label, .lbl { font-weight: 800; font-size: .9rem; color: var(--brown-2); }
+.field input, .field select, .field textarea, .line-items select, .line-items input {
+  width: 100%; border: 1.5px solid var(--line); background: var(--cream);
+  border-radius: 16px; padding: 12px 14px; min-width: 0; font-size: 16px;
+}
+.field input:focus, .field select:focus, .line-items select:focus, .line-items input:focus {
+  outline: none; border-color: var(--pink);
+}
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.line-items { display: flex; flex-direction: column; gap: 8px; margin: 6px 0 10px; }
+.li-row { display: grid; grid-template-columns: minmax(0, 1fr) 70px 40px; gap: 8px; align-items: center; }
+.li-row .x { height: 40px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--cream); color: var(--muted); }
+.total-box {
+  display: flex; justify-content: space-between; align-items: center;
+  background: var(--cream); border: 1.5px solid var(--line); border-radius: 16px;
+  padding: 14px 16px; margin: 6px 0 16px; font-weight: 800;
+}
+.total-box strong { font-family: var(--font-display); font-size: 1.35rem; color: var(--pink-dark); }
+.form-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 6px; }
+.form-actions.three { grid-template-columns: auto 1fr 1fr; }
+.detail-row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px dashed var(--line); gap: 10px; }
+.detail-row span:first-child { color: var(--muted); font-weight: 700; }
+
+.toast {
+  position: fixed; left: 50%; bottom: calc(env(safe-area-inset-bottom) + 24px); transform: translate(-50%, 20px);
+  background: var(--toast-bg); color: var(--bg); padding: 11px 18px; border-radius: 14px; font-weight: 700;
+  opacity: 0; pointer-events: none; transition: all .2s; z-index: 80;
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+@media (min-width: 700px) {
+  .stats { grid-template-columns: repeat(4, 1fr); }
+  .cal-cell { min-height: 92px; padding: 6px; }
+  .cal-chip { font-size: .75rem; }
+}
+
+/* ---------- flowery layer ---------- */
+body::after {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background: var(--petal-faint);
+  -webkit-mask: var(--garden) 0 0 / 260px 260px repeat; mask: var(--garden) 0 0 / 260px 260px repeat;
+}
+.bloom {
+  display: inline-block; width: 1em; height: 1em; flex: none;
+  background: var(--c, var(--pink));
+  -webkit-mask: var(--bloom) center / contain no-repeat; mask: var(--bloom) center / contain no-repeat;
+}
+.brand .logo { width: 44px; height: 38px; border-radius: 10px; object-fit: cover; }
+.drawer-logo { display: block; width: 150px; max-width: 100%; border-radius: 18px; margin: 0 auto 6px; }
+.drawer-head { text-align: center; }
+
+.page-head h1 { font-size: 2.3rem; display: flex; align-items: center; gap: 10px; }
+.page-head h1::after {
+  content: ""; width: 22px; height: 22px; flex: none; background: var(--lilac); opacity: .8;
+  -webkit-mask: var(--bloom) center / contain no-repeat; mask: var(--bloom) center / contain no-repeat;
+  transform: rotate(18deg);
+}
+
+.card, .stat, .item { border: 1.5px solid var(--line); }
+.card { position: relative; overflow: hidden; }
+.card::after {
+  content: ""; position: absolute; right: -18px; top: -18px; width: 70px; height: 70px;
+  background: var(--pink-soft); opacity: .7; pointer-events: none;
+  -webkit-mask: var(--bloom) center / contain no-repeat; mask: var(--bloom) center / contain no-repeat;
+}
+.card > * { position: relative; z-index: 1; }
+
+/* stat tiles: a coloured bloom instead of a side bar */
+.stat::before {
+  top: 14px; right: 14px; left: auto; bottom: auto; width: 22px; height: 22px;
+  -webkit-mask: var(--bloom) center / contain no-repeat; mask: var(--bloom) center / contain no-repeat;
+}
+.stat { padding: 16px 18px; }
+
+.btn { border-radius: 999px; font-family: var(--font-body); font-weight: 700; letter-spacing: .01em; }
+.btn.primary {
+  background: linear-gradient(135deg, var(--pink), var(--pink-dark));
+  box-shadow: 0 6px 16px rgba(160, 92, 105, .28);
+}
+.btn.small { border-radius: 999px; }
+.icon-btn { border-radius: 50%; background: var(--pink-soft); border-color: transparent; color: var(--pink-dark); }
+.close-btn { background: var(--pink-soft); color: var(--pink-dark); }
+
+.tabs { border-radius: 999px; background: var(--pink-soft); }
+.tabs button { border-radius: 999px; font-weight: 700; }
+.badge { font-weight: 800; }
+.pill { font-weight: 800; }
+
+.remind { border-radius: 22px; background: var(--card); border: 1.5px dashed var(--line); }
+.remind .d { font-weight: 800; }
+
+.item { border-radius: 22px; }
+.item .title, .remind .n { font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; }
+
+.drawer a { border-radius: 999px; font-weight: 700; }
+.drawer-head .brand { margin-bottom: 4px; }
+
+.cal-cell { border-radius: 14px; }
+.cal-cell.is-today { border-color: var(--pink); box-shadow: 0 0 0 3px var(--pink-soft), 0 0 14px var(--glow); }
+.cal-chip { border-radius: 999px; padding: 1px 6px; }
+
+.modal { border-top: 4px solid var(--pink-soft); }
+.modal-head h2 { font-family: var(--font-display); font-weight: 600; }
+.field input, .field select, .field textarea, .line-items select, .line-items input { border-radius: 18px; }
+.total-box { border-style: dashed; }
+
+.empty .bloom { display: block; margin: 0 auto 8px; width: 36px; height: 36px; --c: var(--lilac); opacity: .8; }
+.legend span::before { border-radius: 50%; }
+
+.stat .label { padding-right: 28px; font-size: .72rem; letter-spacing: .06em; }
+
+/* ---------- Nuha extras ---------- */
+.stat .value { font-family: var(--font-body); font-weight: 800; }
+.total-box strong { font-family: var(--font-body); font-weight: 800; }
+.section-label { font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; color: var(--pink-dark); margin: 6px 0 8px; }
+.seg { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.seg label { cursor: pointer; }
+.seg input { position: absolute; opacity: 0; pointer-events: none; }
+.seg span { display: inline-block; padding: 9px 14px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--cream); font-weight: 700; font-size: .92rem; }
+.seg input:checked + span { background: var(--pink); color: var(--on-accent); border-color: var(--pink); }
+.seg input:focus-visible + span { outline: 2px solid var(--pink); outline-offset: 2px; }
+.sum-row { display: flex; justify-content: space-between; font-size: .95rem; color: var(--brown-2); padding: 2px 0; }
+.quick-wa { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.quick-wa .btn { flex: 1 1 auto; }
+.cat { font-size: .78rem; font-weight: 800; color: var(--green); }
+
+.order-card { display: flex; flex-direction: column; }
+.order-card .item { position: relative; z-index: 1; }
+.next-btn {
+  align-self: flex-end; margin: -10px 14px 0 0; padding: 16px 16px 8px; border: 1.5px solid var(--line); border-top: 0;
+  border-radius: 0 0 18px 18px; background: var(--pink-soft); color: var(--pink-dark); font-weight: 800; font-size: .9rem;
+}
+.next-btn:active { background: var(--pink); color: var(--on-accent); }
+a.btn { text-decoration: none; }
+.track-row { display: flex; gap: 8px; align-items: center; }
+.track-row input { flex: 1; min-width: 0; }
+.scan-btn { flex: none; cursor: pointer; }
+
+/* ---------- photos ---------- */
+.pay-Refunded { --bg-c: var(--st-done-bg); --fg-c: var(--st-done-fg); }
+.thumbs { display: flex; gap: 6px; margin-top: 8px; align-items: center; }
+.thumb { width: 44px; height: 44px; border-radius: 12px; object-fit: cover; border: 1.5px solid var(--line); background: var(--cream); flex: none; }
+.thumb-empty, .li-thumb.thumb-empty, .prod-photo.thumb-empty { display: grid; place-items: center; }
+.thumb-empty .bloom { width: 50%; height: 50%; --c: var(--line); }
+.thumbs .more { font-weight: 800; font-size: .85rem; color: var(--muted); }
+.li-row { grid-template-columns: 40px minmax(0, 1fr) 64px 40px; }
+.li-thumb { width: 40px; height: 40px; border-radius: 10px; object-fit: cover; border: 1.5px solid var(--line); background: var(--cream); }
+.item.with-photo { grid-template-columns: auto 1fr auto; align-items: center; }
+.prod-photo { width: 64px; height: 64px; border-radius: 16px; object-fit: cover; border: 1.5px solid var(--line); background: var(--cream); flex: none; }
+.photo-pick { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.remind .thumbs { margin: 6px 0 2px; }
+.remind .thumb { width: 36px; height: 36px; border-radius: 10px; }
+
+/* ---------- report, customers, receipts ---------- */
+.chg { font-weight: 800; }
+.chg.up { color: var(--green); }
+.chg.down { color: var(--red); }
+.chg.flat { color: var(--muted); }
+.rank { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; }
+.rank-row { display: flex; gap: 12px; align-items: center; }
+.rank-body { flex: 1; min-width: 0; }
+.rank-name { font-weight: 800; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bar { height: 8px; border-radius: 999px; background: var(--pink-soft); margin: 6px 0 2px; overflow: hidden; }
+.bar span { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--chart-a1), var(--chart-a2)); }
+.kv { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-bottom: 1px dashed var(--line); font-variant-numeric: tabular-nums; }
+.kv.sub { padding: 4px 0 4px 14px; font-size: .9rem; color: var(--muted); border-bottom: 0; }
+.kv.total { border-bottom: 0; font-size: 1.1rem; color: var(--pink-dark); }
+.receipt-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.receipt-thumb { width: 56px; height: 56px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--cream); padding: 0; overflow: hidden; display: grid; place-items: center; font-size: 1.4rem; }
+.receipt-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.rc-flag { font-size: .95rem; }
+.lightbox { position: fixed; inset: 0; z-index: 90; background: rgba(0, 0, 0, .85); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: max(16px, env(safe-area-inset-top, 0px)) 16px max(16px, env(safe-area-inset-bottom, 0px)); }
+.lightbox img { max-width: 100%; max-height: 80vh; border-radius: 12px; }
+
+/* ---------- bulk receipts ---------- */
+.btn-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 6px; }
+.btn-pair .btn { padding: 12px 10px; font-size: .92rem; white-space: normal; }
+.rc-list { display: flex; flex-direction: column; gap: 12px; }
+.rc-item { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 12px; padding: 12px; border: 1.5px solid var(--line); border-radius: 18px; background: var(--card); }
+.rc-img { width: 76px; height: 110px; object-fit: cover; object-position: top; border-radius: 10px; border: 1px solid var(--line); }
+.rc-fields { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.rc-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 8px; }
+.rc-fields label { display: flex; flex-direction: column; gap: 3px; font-size: .8rem; font-weight: 800; color: var(--brown-2); min-width: 0; }
+.rc-fields input, .rc-fields select { width: 100%; min-width: 0; border: 1.5px solid var(--line); background: var(--cream); border-radius: 12px; padding: 8px 10px; font-size: 16px; }
+
+/* ---------- WhatsApp import ---------- */
+.steps { margin: -4px 0 12px; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: .95rem; }
+.wa-card { display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; border: 1.5px solid var(--line); border-radius: 18px; background: var(--card); cursor: pointer; }
+.wa-card input { width: 22px; height: 22px; margin-top: 2px; accent-color: var(--pink); flex: none; }
+.wa-card.dup { opacity: .75; border-style: dashed; }
+.wa-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.warn-note { font-size: .82rem; font-weight: 700; color: var(--red); }
+.pull-line { margin: -6px 0 12px; font-size: .85rem; color: var(--muted); }
+.link-btn { border: 0; background: none; padding: 0; color: var(--pink-dark); font-weight: 800; text-decoration: underline; font-size: inherit; }
+
+/* ---------- wallpapers ---------- */
+body[data-wall="plain"]::after { display: none; }
+body[data-wall="sparkle"]::after {
+  background: var(--pink); opacity: .16;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cpath d='M40 20l4 14 14 4-14 4-4 14-4-14-14-4 14-4z'/%3E%3Cpath d='M130 90l3 9 9 3-9 3-3 9-3-9-9-3 9-3z'/%3E%3Cpath d='M70 140l2 6 6 2-6 2-2 6-2-6-6-2 6-2z'/%3E%3Ccircle cx='150' cy='30' r='2'/%3E%3Ccircle cx='20' cy='110' r='1.6'/%3E%3C/svg%3E") 0 0 / 180px 180px repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cpath d='M40 20l4 14 14 4-14 4-4 14-4-14-14-4 14-4z'/%3E%3Cpath d='M130 90l3 9 9 3-9 3-3 9-3-9-9-3 9-3z'/%3E%3Cpath d='M70 140l2 6 6 2-6 2-2 6-2-6-6-2 6-2z'/%3E%3Ccircle cx='150' cy='30' r='2'/%3E%3Ccircle cx='20' cy='110' r='1.6'/%3E%3C/svg%3E") 0 0 / 180px 180px repeat;
+}
+body[data-wall="gingham"]::after {
+  -webkit-mask: none; mask: none;
+  background:
+    repeating-linear-gradient(0deg, var(--petal-faint) 0 14px, transparent 14px 28px),
+    repeating-linear-gradient(90deg, var(--petal-faint) 0 14px, transparent 14px 28px);
+}
+body[data-wall="photo"]::after {
+  -webkit-mask: none; mask: none;
+  background: linear-gradient(var(--wall-veil), var(--wall-veil)), var(--wall-img) center / cover no-repeat;
+}
+.wall-prev { width: 64px; height: 96px; object-fit: cover; border-radius: 12px; border: 1.5px solid var(--line); }
+
+.demo-note { display: none; margin: 12px max(16px, env(safe-area-inset-right, 0px)) 0 max(16px, env(safe-area-inset-left, 0px)); padding: 10px 14px; border-radius: 14px; background: var(--pink-soft); color: var(--pink-dark); font-weight: 800; font-size: .88rem; text-align: center; }
+body.is-demo .demo-note { display: block; }
+
+</style>
+
+  <header class="topbar">
+    <button class="icon-btn" id="menuBtn" aria-label="Open menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <div class="brand"><img class="logo" src="data:image/jpeg;base64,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" alt="" /><span id="brandName">Kedai Manis</span></div>
+  </header>
+
+  <div class="scrim" id="scrim"></div>
+  <nav class="drawer" id="drawer" aria-label="Main">
+    <div class="drawer-head">
+      <img class="drawer-logo" src="data:image/jpeg;base64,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" alt="" />
+      <div class="brand big" style="justify-content:center"><span id="drawerBrand">Kedai Manis</span></div>
+      <div class="muted" id="drawerOwner"></div>
+    </div>
+    <a href="#dashboard" data-page="dashboard">🌸 Dashboard</a>
+    <a href="#orders" data-page="orders">💌 Orders</a>
+    <a href="#calendar" data-page="calendar">🗓️ Calendar</a>
+    <a href="#report" data-page="report">📊 Report</a>
+    <a href="#customers" data-page="customers">👥 Customers</a>
+    <a href="#products" data-page="products">🌷 Products</a>
+    <a href="#inventory" data-page="inventory">🧺 Supplies</a>
+    <a href="#expenses" data-page="expenses">👛 Expenses</a>
+    <a href="#shop" data-page="shop">🎀 Settings</a>
+  </nav>
+
+  <div class="demo-note" id="demoNote">✨ Demo: example data, saved only in your browser. Try anything!</div>
+  <main id="view"></main>
+
+  <div class="modal-wrap" id="modalWrap" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <h2 id="modalTitle"></h2>
+        <button class="close-btn" id="modalClose" aria-label="Close">✕</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+/* Nuha Orders: order manager for Precious Nuha (flower lamps).
+   Data lives on this phone (localStorage); receipt pictures live in IndexedDB.
+   Optional sync: everything is encrypted on the phone with the sync code and kept in this
+   site's own Cloudflare D1 (functions/api/sync), so 2 phones share the same orders. */
+(() => {
+  "use strict";
+
+  // A demo build (window.APP_DEMO) runs on example data kept in each visitor's own browser.
+  const DEMO = !!window.APP_DEMO;
+  const STORE_KEY = DEMO ? "order-app-demo-v1" : "kedai-manis-v1";
+  const hasClaudeApi = () => !DEMO && !!(window.claude && typeof window.claude.use === "function");
+  const STATUSES = ["New", "Making", "Ready", "Posted", "Completed", "Cancelled"];
+  const ACTIVE = ["New", "Making", "Ready"];
+  const PAY_METHODS = ["DuitNow QR", "Bank Transfer", "Cash (pickup)"];
+  const PAY_STATUS = ["Unpaid", "Paid", "Refunded"];
+  // Delivery as on the website: postage is charged per lamp; pickup in Taman Sentosa, Klang is free.
+  const DELIVERY = ["Semenanjung", "Sabah / Sarawak", "Self pickup"];
+  const postFee = (d) => d === "Semenanjung" ? Number(db.settings.postSM ?? 10) : d === "Sabah / Sarawak" ? Number(db.settings.postSS ?? 45) : 0;
+  const EXP_CATS = ["Materials", "Packaging", "Postage", "Equipment", "Other"];
+
+  // ---------- helpers ----------
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+  const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const rm = (n) => "RM" + (Number(n) || 0).toFixed(2);
+  const pad = (n) => String(n).padStart(2, "0");
+  const ymd = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  const parseYmd = (s) => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
+  const addDays = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
+  const todayStr = () => ymd(new Date());
+  const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  const MONTHS_FULL = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  const DOW = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+  const prettyDate = (s) => { if (!s) return "-"; const d = parseYmd(s); return `${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`; };
+  const relDate = (s) => {
+    const diff = Math.round((parseYmd(s) - parseYmd(todayStr())) / 86400000);
+    if (diff === 0) return "Today";
+    if (diff === 1) return "Tomorrow";
+    if (diff === -1) return "Yesterday";
+    if (diff < 0) return `${-diff} days late`;
+    const d = parseYmd(s);
+    return `${DOW[d.getDay()]}, ${d.getDate()} ${MONTHS[d.getMonth()]}`;
+  };
+  const ADDON_RE = /paper bag|^box|wish card|add-on/i;
+  const isAddon = (it) => {
+    if (it.productId === "receipt-only") return true;
+    const p = db.products.find((x) => x.id === it.productId) || db.products.find((x) => x.name === it.name);
+    return p ? p.category === "Add-on" : ADDON_RE.test(it.name || "");
+  };
+  const productOf = (it) => db.products.find((x) => x.id === it.productId) || db.products.find((x) => x.name === it.name);
+  const thumb = (it, cls = "thumb") => {
+    const pr = it && (it.img ? it : productOf(it));
+    return pr && pr.img ? `<img class="${cls}" src="${esc(pr.img)}" alt="" loading="lazy" />` : `<span class="${cls} thumb-empty"><span class="bloom"></span></span>`;
+  };
+  const lampThumbs = (o) => {
+    const lamps = o.items.filter((i) => !isAddon(i));
+    return lamps.length ? `<div class="thumbs">${lamps.slice(0, 4).map((i) => thumb(i)).join("")}${lamps.length > 4 ? `<span class="more">+${lamps.length - 4}</span>` : ""}</div>` : "";
+  };
+  // Shrink a picked photo so it stays small in the database.
+  const shrinkPhoto = (file, size = 240, whole = false, quality = 0.8) => new Promise((ok, fail) => {
+    const img = new Image();
+    const url = URL.createObjectURL(file);
+    img.onload = () => {
+      const k = Math.min(1, size / (whole ? Math.max(img.width, img.height) : Math.min(img.width, img.height)));
+      const w = Math.round(img.width * k), h = Math.round(img.height * k);
+      const c = document.createElement("canvas");
+      c.width = whole ? w : Math.min(w, size); c.height = whole ? h : Math.min(h, size);
+      c.getContext("2d").drawImage(img, (c.width - w) / 2, (c.height - h) / 2, w, h);
+      URL.revokeObjectURL(url);
+      ok(c.toDataURL("image/jpeg", quality));
+    };
+    img.onerror = () => { URL.revokeObjectURL(url); fail(); };
+    img.src = url;
+  });
+  const itemsTotal = (o) => o.items.reduce((t, i) => t + (Number(i.price) || 0) * (Number(i.qty) || 0), 0);
+  const orderTotal = (o) => itemsTotal(o) + (Number(o.postage) || 0);
+  const lampCount = (o) => o.items.filter((i) => !isAddon(i)).reduce((t, i) => t + (Number(i.qty) || 0), 0);
+  const itemCount = lampCount;
+  const waLink = (phone, text) => {
+    let p = String(phone || "").replace(/\D/g, "");
+    if (!p) return null;
+    if (p.startsWith("0")) p = "6" + p; // Malaysian numbers: 01x… → 601x…
+    return `https://wa.me/${p}` + (text ? `?text=${encodeURIComponent(text)}` : "");
+  };
+
+  // ---------- data ----------
+  function seed() {
+    const t = new Date();
+    const d = (n) => ymd(addDays(t, n));
+    const products = [
+      { id: "p-rose", name: "Rose Lamp", price: 45, category: "USB + LED" },
+      { id: "p-daisy", name: "Daisy Lamp", price: 39, category: "LED" },
+      { id: "p-tulip", name: "Tulip Lamp", price: 55, category: "USB + LED" },
+      { id: "p-sunflower", name: "Sunflower Lamp", price: 49, category: "USB + LED" },
+      { id: "p-lily-big", name: "Lily Garden (Big)", price: 79, category: "LED · Big size" },
+      { id: "p-bag", name: "Window paper bag", price: 3, category: "Add-on" },
+      { id: "p-box", name: "Gift box", price: 12, category: "Add-on" },
+      { id: "p-card", name: "Wish card", price: 2, category: "Add-on" },
+    ];
+    const P = Object.fromEntries(products.map((x) => [x.id, x]));
+    const it = (id, qty) => ({ productId: id, name: P[id].name, price: P[id].price, qty });
+    let no = 1000;
+    const mk = (customer, phone, date, items, status, payStatus, delivery, extra = {}) => {
+      const lamps = items.filter((i) => P[i.productId].category !== "Add-on").reduce((a, i) => a + i.qty, 0);
+      return { id: uid(), code: `DEMO-${++no}`, customer, phone, date, items, status, payMethod: delivery === "Self pickup" && payStatus === "Paid" && no % 3 === 0 ? "Cash (pickup)" : "DuitNow QR", payStatus,
+        delivery, postage: delivery === "Semenanjung" ? 10 * lamps : delivery === "Sabah / Sarawak" ? 45 * lamps : 0,
+        address: delivery === "Self pickup" ? "" : extra.address || "No 12, Jalan Contoh 3, 40000 Shah Alam", wish: extra.wish || "", tracking: extra.tracking || "", notes: "Example order", createdAt: Date.now() };
+    };
+    const orders = [
+      mk("Contoh: Alya", "012-000 1101", d(-24), [it("p-rose", 2), it("p-card", 1)], "Completed", "Paid", "Semenanjung", { tracking: "630000000101", wish: "Happy anniversary!" }),
+      mk("Contoh: Balqis", "012-000 1102", d(-20), [it("p-daisy", 1), it("p-bag", 1)], "Completed", "Paid", "Self pickup"),
+      mk("Contoh: Camelia", "012-000 1103", d(-16), [it("p-lily-big", 1)], "Completed", "Paid", "Sabah / Sarawak", { address: "Lot 8, Taman Contoh, 88000 Kota Kinabalu", tracking: "630000000103" }),
+      mk("Contoh: Alya", "012-000 1101", d(-12), [it("p-tulip", 1), it("p-box", 1)], "Completed", "Paid", "Self pickup"),
+      mk("Contoh: Dahlia", "012-000 1104", d(-8), [it("p-sunflower", 2)], "Completed", "Paid", "Semenanjung", { tracking: "630000000105" }),
+      mk("Contoh: Erina", "012-000 1105", d(-5), [it("p-rose", 1), it("p-daisy", 1)], "Posted", "Paid", "Semenanjung", { tracking: "630000000106" }),
+      mk("Contoh: Farhana", "012-000 1106", d(-1), [it("p-tulip", 2), it("p-card", 2)], "Ready", "Paid", "Semenanjung", { wish: "Selamat hari jadi, Ibu 🤍" }),
+      mk("Contoh: Ghazal", "012-000 1107", d(0), [it("p-daisy", 2), it("p-bag", 2)], "Ready", "Paid", "Self pickup"),
+      mk("Contoh: Hani", "012-000 1108", d(1), [it("p-lily-big", 1), it("p-card", 1)], "Making", "Paid", "Semenanjung"),
+      mk("Contoh: Iman", "012-000 1109", d(3), [it("p-rose", 3)], "New", "Unpaid", "Semenanjung"),
+      mk("Contoh: Balqis", "012-000 1102", d(6), [it("p-sunflower", 1), it("p-bag", 1)], "New", "Unpaid", "Self pickup"),
+      mk("Contoh: Jasmin", "012-000 1110", d(9), [it("p-tulip", 1)], "New", "Unpaid", "Sabah / Sarawak", { address: "No 3, Jalan Contoh, 93000 Kuching" }),
+    ];
+    return {
+      settings: { business: DEMO ? "Kedai Bunga Demo" : "My Flower Shop", owner: "Sis", prefix: "DEMO-", nextNo: no + 1, ordersSheet: "", productsSheet: "", postSM: 10, postSS: 45, wall: "bloom" },
+      products,
+      inventory: [
+        { id: uid(), name: "Pipe cleaner (pink)", qty: 2, unit: "pack", min: 5 },
+        { id: uid(), name: "LED fairy light", qty: 1, unit: "set", min: 3 },
+        { id: uid(), name: "Flower pot (small)", qty: 12, unit: "pcs", min: 5 },
+        { id: uid(), name: "Window paper bag", qty: 40, unit: "pcs", min: 20 },
+        { id: uid(), name: "Gift box", qty: 6, unit: "pcs", min: 4 },
+      ],
+      expenses: [
+        { id: uid(), date: d(-3), desc: "Pipe cleaner & LED (Shopee)", category: "Materials", amount: 210 },
+        { id: uid(), date: d(-14), desc: "Box & ribbon", category: "Packaging", amount: 85 },
+        { id: uid(), date: d(-6), desc: "J&T postage", category: "Postage", amount: 60 },
+        { id: uid(), date: d(-2), desc: "Glue gun refill", category: "Equipment", amount: 25 },
+      ],
+      orders,
+    };
+  }
+
+  const COLS = ["orders", "products", "inventory", "expenses"];
+  const emptyDb = () => ({ settings: { business: "My Shop", owner: "", prefix: "PN-", nextNo: 1001, ordersSheet: "", productsSheet: "", postSM: 10, postSS: 45 }, products: [], inventory: [], expenses: [], orders: [] });
+  let db = emptyDb();
+  let cloud = null;            // claude db namespace when running as a published artifact
+  let synced = null;           // last written JSON per doc, to send only changes
+  let loading = true;
+  let writeChain = Promise.resolve();
+
+  const readLocal = () => { try { return JSON.parse(localStorage.getItem(STORE_KEY)); } catch { return null; } };
+  const writeLocal = () => { try { localStorage.setItem(STORE_KEY, JSON.stringify(db)); } catch { /* storage blocked */ } };
+
+  function snapshotDocs() {
+    const m = new Map();
+    m.set("meta/settings", JSON.stringify(db.settings));
+    COLS.forEach((c) => db[c].forEach((x) => m.set(`${c}/${x.id}`, JSON.stringify(x))));
+    return m;
+  }
+  function save() {
+    if (!cloud) { stampChanges(); writeLocal(); scheduleSync(); return; }
+    const next = snapshotDocs();
+    const prev = synced;
+    synced = next;
+    writeChain = writeChain.then(async () => {
+      try {
+        for (const [path, json] of next) if (prev.get(path) !== json) await cloud.doc(path).set(JSON.parse(json));
+        for (const path of prev.keys()) if (!next.has(path)) await cloud.doc(path).delete();
+      } catch (e) {
+        toast(e && e.code === "quota_exceeded" ? "Storage is full. Delete old orders, then try again." : "Not saved. Check your connection and try again.");
+      }
+    });
+  }
+  async function loadCloud() {
+    const [meta, ...lists] = await Promise.all([
+      cloud.doc("meta/settings").get(),
+      ...COLS.map((c) => cloud.collection(c).limit(1000).get()),
+    ]);
+    const d = emptyDb();
+    if (meta.exists) d.settings = { ...d.settings, ...meta.data() };
+    COLS.forEach((c, i) => { d[c] = lists[i].docs.map((doc) => JSON.parse(JSON.stringify(doc.data()))); });
+    db = d;
+    synced = snapshotDocs();
+  }
+  async function boot() {
+    if (DEMO) {
+      const local = readLocal();
+      db = local && Array.isArray(local.orders) ? local : seed();
+      writeLocal();
+      loading = false;
+      document.body.classList.add("is-demo");
+      route();
+      return;
+    }
+    const hasClaude = hasClaudeApi();
+    if (hasClaude) {
+      try {
+        const ns = await Promise.race([window.claude.use("db"), new Promise((r) => setTimeout(() => r(null), 10000))]);
+        if (ns) { cloud = ns; await loadCloud(); }
+      } catch { cloud = null; }
+      if (!cloud) toast("Sign in to sync. Saving on this device only.");
+    }
+    if (!cloud) {
+      const local = readLocal();
+      db = local && Array.isArray(local.orders) ? local : emptyDb();
+      writeLocal();
+    }
+    if (!Array.isArray(db.settings.webSeen)) db.settings.webSeen = db.orders.map((o) => o.webId).filter(Boolean);
+    db.orders.forEach((o) => {
+      if (o.status === "Baking") o.status = "Making";
+      // Orders saved before delivery became its own field kept postage as a line item.
+      const post = (o.items || []).filter((i) => /^postage/i.test(i.name || ""));
+      if (post.length && !o.postage) {
+        o.postage = post.reduce((t, i) => t + (Number(i.price) || 0) * (Number(i.qty) || 0), 0);
+        o.items = o.items.filter((i) => !/^postage/i.test(i.name || ""));
+        if (!o.delivery) o.delivery = /sabah|sarawak/i.test(post[0].name) ? "Sabah / Sarawak" : "Semenanjung";
+      }
+      if (!o.delivery && /self pickup/i.test(o.notes || "")) o.delivery = "Self pickup";
+      if (o.payMethod === "QR / DuitNow") o.payMethod = "DuitNow QR";
+    });
+    await loadReceipts();
+    await moveInlineReceipts();
+    snap = snapshot();
+    loading = false;
+    route();
+    if (!cloud) { paintSync(); scheduleSync(800); }
+    if (hasClaudeApi()) {
+      pullWebOrders(null, true);
+      setInterval(() => { if (document.visibilityState === "visible") pullWebOrders(null, true); }, 120000);
+      document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") pullWebOrders(null, true); });
+    }
+  }
+
+  // ---------- ui shell ----------
+  const view = $("#view");
+  const ui = { orderFilter: "All", orderSearch: "", calMonth: null, calSel: todayStr() };
+
+  function toast(msg) {
+    const t = $("#toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(toast._t);
+    toast._t = setTimeout(() => t.classList.remove("show"), 1800);
+  }
+
+  const drawer = $("#drawer"), scrim = $("#scrim");
+  const setDrawer = (open) => { drawer.classList.toggle("open", open); scrim.classList.toggle("open", open); };
+  $("#menuBtn").onclick = () => setDrawer(true);
+  scrim.onclick = () => setDrawer(false);
+  drawer.addEventListener("click", (e) => { if (e.target.closest("a")) setDrawer(false); });
+
+  function openModal(title, html, onMount) {
+    $("#modalTitle").textContent = title;
+    $("#modalBody").innerHTML = html;
+    $("#modalWrap").hidden = false;
+    document.body.style.overflow = "hidden";
+    onMount && onMount($("#modalBody"));
+  }
+  function closeModal() { $("#modalWrap").hidden = true; document.body.style.overflow = ""; }
+  $("#modalClose").onclick = closeModal;
+  $("#modalWrap").addEventListener("click", (e) => { if (e.target.id === "modalWrap") closeModal(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") { closeModal(); setDrawer(false); } });
+
+  // In-page confirmation (native confirm() is blocked inside the Claude viewer).
+  function ask(message, yesLabel, onYes) {
+    openModal("Are you sure?", `<p style="margin:0 0 18px;font-weight:700">${esc(message)}</p>
+      <div class="form-actions"><button type="button" class="btn" id="askNo">Cancel</button><button type="button" class="btn danger" id="askYes">${esc(yesLabel)}</button></div>`, (root) => {
+      $("#askNo", root).onclick = closeModal;
+      $("#askYes", root).onclick = () => { closeModal(); onYes(); };
+    });
+  }
+
+  const opts = (list, sel) => (sel && !list.includes(sel) ? [sel, ...list] : list).map((v) => `<option ${v === sel ? "selected" : ""}>${esc(v)}</option>`).join("");
+  const pill = (cls, text) => `<span class="pill ${cls}">${esc(text)}</span>`;
+
+  function refreshBrand() {
+    $("#brandName").textContent = db.settings.business;
+    $("#drawerBrand").textContent = db.settings.business;
+    $("#drawerOwner").textContent = db.settings.owner ? `Hi, ${db.settings.owner}` : "";
+    document.title = db.settings.business;
+    applyWall();
+  }
+
+  // ---------- wallpaper ----------
+  const WALLS = [["bloom", "🌸 Flowers"], ["sparkle", "✧ Sparkle"], ["gingham", "🧺 Gingham"], ["plain", "Plain"], ["photo", "🖼️ My photo"]];
+  function applyWall() {
+    const w = db.settings.wall || "bloom";
+    const photo = w === "photo" && db.settings.wallImg;
+    document.body.dataset.wall = photo ? "photo" : w === "photo" ? "bloom" : w;
+    if (photo) document.body.style.setProperty("--wall-img", `url("${db.settings.wallImg}")`);
+    else document.body.style.removeProperty("--wall-img");
+  }
+
+  // ---------- router ----------
+  const pages = { dashboard, orders, calendar, report, customers, products, inventory, expenses, shop: settings };
+  function route() {
+    const page = (location.hash.slice(1) || "dashboard").split("?")[0];
+    const fn = pages[page] || dashboard;
+    $$(".drawer a").forEach((a) => a.classList.toggle("active", a.dataset.page === (pages[page] ? page : "dashboard")));
+    refreshBrand();
+    if (loading) { view.innerHTML = `<div class="empty" style="padding-top:80px">Loading your orders…</div>`; return; }
+    fn();
+    window.scrollTo(0, 0);
+  }
+  const rerender = () => { const y = window.scrollY; const page = (location.hash.slice(1) || "dashboard"); (pages[page] || dashboard)(); window.scrollTo(0, y); };
+  window.addEventListener("hashchange", route);
+
+  // ---------- dashboard ----------
+  function dashboard() {
+    const now = new Date();
+    const monthKey = ymd(now).slice(0, 7);
+    const valid = db.orders.filter((o) => o.status !== "Cancelled");
+    const monthSales = valid.filter((o) => o.date.slice(0, 7) === monthKey).reduce((t, o) => t + orderTotal(o), 0);
+    const active = db.orders.filter((o) => ACTIVE.includes(o.status));
+    const low = db.inventory.filter((i) => Number(i.qty) <= Number(i.min));
+    const monthExp = db.expenses.filter((e) => e.date.slice(0, 7) === monthKey);
+    const expTotal = monthExp.reduce((t, e) => t + Number(e.amount || 0), 0);
+    const today = todayStr();
+    const dueToday = active.filter((o) => o.date === today).length;
+    const reminders = [...active].sort((a, b) => a.date.localeCompare(b.date));
+
+    // last 7 days chart
+    const days = [...Array(7)].map((_, i) => ymd(addDays(now, i - 6)));
+    const sales = days.map((d) => valid.filter((o) => o.date === d).reduce((t, o) => t + orderTotal(o), 0));
+    const exps = days.map((d) => db.expenses.filter((e) => e.date === d).reduce((t, e) => t + Number(e.amount || 0), 0));
+
+    const starter = !db.products.length && !db.orders.length ? `<section class="card" style="margin-bottom:16px"><h3>Welcome! Start here</h3>
+        <p class="muted">Moving from another phone or the old app? Go to <a href="#shop">Settings</a> → <b>Import</b> (backup file) or <b>Sync 2 phones</b> → I have a sync code.</p></section>` : "";
+    view.innerHTML = starter + `
+      <div class="page-head"><div><h1>Dashboard</h1><p>Welcome back${db.settings.owner ? ", " + esc(db.settings.owner) : ""} 👋</p></div></div>
+      <div class="stats">
+        <div class="stat" style="--c:var(--pink)"><div class="label">Sales · ${MONTHS[now.getMonth()]}</div><div class="value">${rm(monthSales)}</div><div class="sub">Profit ${rm(monthStats(monthKey).profit)}</div></div>
+        <div class="stat" style="--c:var(--yellow)"><div class="label">Active orders</div><div class="value">${active.length}</div><div class="sub">${dueToday} due today</div></div>
+        <div class="stat" style="--c:var(--red)"><div class="label">Low stock</div><div class="value">${low.length}</div><div class="sub ${low.length ? "warn" : ""}">${low.length ? low.length + " to restock" : "All good"}</div></div>
+        <div class="stat" style="--c:var(--green)"><div class="label">Expenses · ${MONTHS[now.getMonth()]}</div><div class="value">${rm(expTotal)}</div><div class="sub">${monthExp.length} records</div></div>
+      </div>
+
+      <section class="card">
+        <div class="row-between"><h3>💐 Order Reminders</h3><span class="badge">${reminders.length}</span></div>
+        ${reminders.length ? `<div class="hscroll">${reminders.map((o) => `
+          <button class="remind" data-order="${o.id}">
+            <div class="d" ${o.date < today ? 'style="color:var(--red)"' : ""}>${esc(relDate(o.date))}</div>
+            ${lampThumbs(o)}
+            <div class="n">${esc(o.customer)}</div>
+            <div class="m">${itemCount(o)} lamp${itemCount(o) === 1 ? "" : "s"} · ${rm(orderTotal(o))}</div>
+            <div style="margin-top:6px">${pill("st-" + o.status, o.status)}</div>
+          </button>`).join("")}</div>` : `<div class="empty"><span class="bloom"></span>No active orders. Time to make more blooms 🌷</div>`}
+      </section>
+
+      <section class="card">
+        <h3>Sales vs Expenses</h3>
+        <div class="muted">Last 7 days</div>
+        ${barChart(days, sales, exps)}
+        <div class="legend"><span style="--c:var(--pink)">Sales ${rm(sales.reduce((a, b) => a + b, 0))}</span><span style="--c:var(--yellow)">Expenses ${rm(exps.reduce((a, b) => a + b, 0))}</span></div>
+      </section>
+
+      ${low.length ? `<section class="card"><div class="row-between"><h3>📦 Restock soon</h3><a class="btn small" href="#inventory">View</a></div>
+        <div class="list" style="margin-top:12px">${low.map((i) => `<div class="item low"><div><div class="title">${esc(i.name)}</div><div class="meta">Min ${esc(i.min)} ${esc(i.unit)}</div></div><div class="right"><span class="amt" style="color:var(--red)">${esc(i.qty)} ${esc(i.unit)}</span></div></div>`).join("")}</div></section>` : ""}
+    `;
+    $$("[data-order]", view).forEach((b) => (b.onclick = () => orderForm(db.orders.find((o) => o.id === b.dataset.order))));
+  }
+
+  function barChart(days, a, b) {
+    const W = 340, H = 200, top = 12, bottom = 26, left = 6, right = 6;
+    const max = Math.max(1, ...a, ...b);
+    const slot = (W - left - right) / days.length;
+    const bw = Math.min(14, slot / 3.2);
+    const h = (v) => ((H - top - bottom) * v) / max;
+    const base = H - bottom;
+    let bars = "";
+    days.forEach((d, i) => {
+      const cx = left + slot * i + slot / 2;
+      const ha = Math.max(h(a[i]), 2), hb = Math.max(h(b[i]), 2);
+      bars += `<rect x="${cx - bw - 1}" y="${base - ha}" width="${bw}" height="${ha}" rx="${bw / 2}" fill="url(#gPink)"><title>${DOW[parseYmd(d).getDay()]} sales ${rm(a[i])}</title></rect>`;
+      bars += `<rect x="${cx + 1}" y="${base - hb}" width="${bw}" height="${hb}" rx="${bw / 2}" fill="url(#gYel)"><title>${DOW[parseYmd(d).getDay()]} expenses ${rm(b[i])}</title></rect>`;
+      bars += `<text x="${cx}" y="${H - 6}" text-anchor="middle">${DOW[parseYmd(d).getDay()]}</text>`;
+    });
+    return `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Sales versus expenses for the last 7 days">
+      <defs>
+        <linearGradient id="gPink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--chart-a1)"/><stop offset="1" style="stop-color:var(--chart-a2)"/></linearGradient>
+        <linearGradient id="gYel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--chart-b1)"/><stop offset="1" style="stop-color:var(--chart-b2)"/></linearGradient>
+      </defs>
+      <line x1="0" x2="${W}" y1="${base}" y2="${base}" style="stroke:var(--line)"/>${bars}</svg>`;
+  }
+
+  // ---------- Google Sheet sync (website orders + product list) ----------
+  // Runs only inside Claude: reads the viewer's Google Drive through the connector.
+  const DRIVE = "Google Drive";
+  const sheetId = (v) => { const t = String(v || "").trim(); const m = t.match(/\/d\/([\w-]{20,})/); return m ? m[1] : /^[\w-]{20,}$/.test(t) ? t : ""; };
+
+  function parseCSV(text) {
+    const rows = []; let row = [], cur = "", q = false;
+    for (let i = 0; i < text.length; i++) {
+      const ch = text[i];
+      if (q) { if (ch === '"') { if (text[i + 1] === '"') { cur += '"'; i++; } else q = false; } else cur += ch; }
+      else if (ch === '"') q = true;
+      else if (ch === ",") { row.push(cur); cur = ""; }
+      else if (ch === "\n" || ch === "\r") { if (ch === "\r" && text[i + 1] === "\n") i++; row.push(cur); rows.push(row); row = []; cur = ""; }
+      else cur += ch;
+    }
+    if (cur || row.length) { row.push(cur); rows.push(row); }
+    const head = (rows.shift() || []).map((h) => h.trim().toLowerCase());
+    return rows.filter((r) => r.some((c) => c.trim())).map((r) => Object.fromEntries(head.map((h, i) => [h, (r[i] || "").trim()])));
+  }
+
+  const DRIVE_ERRORS = {
+    server_not_connected: "Google Drive is not connected. Add it in claude.ai → Settings → Connectors.",
+    needs_reauth: "Google Drive needs reconnecting. Go to claude.ai → Settings → Connectors.",
+    not_in_manifest: "This app is not allowed to read Google Drive. Allow it in the app's permissions, then try again.",
+    approval_required: "Allow Google Drive access when Claude asks, then tap the button again.",
+    selection_required: "Choose which Google Drive account to use when Claude asks, then try again.",
+    blocked_by_policy: "Your organization blocks Google Drive for this app.",
+    server_unavailable: "Google Drive is not answering right now. Try again in a minute.",
+    tool_error: "Could not open that Sheet. Check the link and that it belongs to your Google account.",
+  };
+
+  async function readSheet(id) {
+    const hasClaude = hasClaudeApi();
+    const mcp = hasClaude ? await window.claude.use("mcp") : null;
+    if (!mcp) {
+      if (hasClaude) throw { code: "no_drive" };
+      // Outside Claude: works for a Sheet shared as "anyone with the link" (e.g. the website product list).
+      let res;
+      try { res = await fetch(`https://docs.google.com/spreadsheets/d/${id}/export?format=csv`, { cache: "no-store" }); }
+      catch { throw { code: "local", message: "Could not reach Google Sheets. Check the internet and try again." }; }
+      const text = res.ok ? await res.text() : "";
+      if (!res.ok || /^\s*<(!doctype|html)/i.test(text)) throw { code: "local", message: "That Sheet is private. Share it as \"Anyone with the link can view\" to pull from it here." };
+      return parseCSV(text);
+    }
+    const res = await mcp.callTool(DRIVE, "download_file_content", { fileId: id, exportMimeType: "text/csv" }, { cache: false });
+    const text = fileText(res);
+    if (text == null) {
+      const kinds = (res && Array.isArray(res.content) ? res.content : []).map((b) => (b && b.type) + (b && b.resource ? ":" + Object.keys(b.resource).join("/") : "")).join(", ");
+      const pc = res && res.payload && res.payload.content;
+      throw { code: "no_file", detail: `blocks [${kinds || "none"}] content "${String(pc).slice(0, 30)}"` };
+    }
+    return parseCSV(text);
+  }
+  // Google Drive sends the file either as base64 in payload.content, or as a separate
+  // resource block while payload.content only says "(file sent separately)".
+  function fileText(res) {
+    const fromB64 = (s) => { try { return new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g, "")), (c) => c.charCodeAt(0))); } catch { return null; } };
+    for (const b of (res && Array.isArray(res.content) ? res.content : [])) {
+      const r = b && (b.resource || b);
+      if (r && typeof r.text === "string" && b.type !== "text") return r.text;
+      if (r && typeof r.blob === "string") { const t = fromB64(r.blob); if (t != null) return t; }
+    }
+    const c = res && res.payload && res.payload.content;
+    return typeof c === "string" ? fromB64(c) : null;
+  }
+  const driveError = (e) => {
+    const known = e && (e.code === "local" ? e.message : DRIVE_ERRORS[e.code]);
+    if (known) return known;
+    const why = e && (e.detail || e.code || e.message || e.name);
+    return "Could not read Google Drive. Try again." + (why ? ` (${String(why).slice(0, 120)})` : "");
+  };
+
+  // Website orders are pulled when the app opens, every 2 minutes while it is on screen,
+  // and whenever the button is tapped. Nothing can run while the app is closed.
+  let pulling = false, autoOff = false, lastPull = 0, pullProblem = "";
+  const pullLine = () => {
+    if (!hasClaudeApi()) return "";
+    if (!sheetId(db.settings.ordersSheet)) return `🌐 Website orders: add the Sheet link in <a href="#shop">Settings</a>`;
+    if (pulling) return "🌐 Checking website orders…";
+    if (pullProblem === "no_drive") return `🌐 Website orders are added when the owner (the Google account with the orders Sheet) opens this app · <button type="button" class="link-btn" data-pull>Check now</button>`;
+    if (pullProblem) return `🌐 <span class="warn-note">${esc(pullProblem)}</span> · <button type="button" class="link-btn" data-pull>Try again</button>`;
+    const when = lastPull ? new Date(lastPull).toLocaleTimeString("en-MY", { hour: "numeric", minute: "2-digit" }) : "";
+    return `🌐 Website orders come in by themselves${when ? ` · checked ${when}` : ""} · <button type="button" class="link-btn" data-pull>Check now</button>`;
+  };
+  const showPullLine = () => { const el = document.getElementById("pullLine"); if (el) el.innerHTML = pullLine(); };
+  document.addEventListener("click", (e) => { if (e.target.closest("[data-pull]")) pullWebOrders(null, false); });
+  // "20 December 2026" -> "2026-12-20"
+  function preorderDate(s) {
+    const m = String(s || "").match(/(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})/);
+    if (!m) return "";
+    const mi = MONTHS_FULL.findIndex((x) => x.toLowerCase().startsWith(m[2].slice(0, 3).toLowerCase()));
+    return mi < 0 ? "" : `${m[3]}-${pad(mi + 1)}-${pad(Number(m[1]))}`;
+  }
+
+  async function pullWebOrders(btn, auto = false) {
+    const id = sheetId(db.settings.ordersSheet);
+    if (!id) { if (!auto) { toast("Add your orders Sheet link in Settings first"); location.hash = "#shop"; } return; }
+    if (pulling || (auto && autoOff)) return;
+    pulling = true; showPullLine();
+    const label = btn ? btn.textContent : "";
+    if (btn) { btn.disabled = true; btn.textContent = "Pulling…"; }
+    try {
+      const rows = await readSheet(id);
+      // Remember every website order ever pulled, so one deleted in the app is not pulled again.
+      if (!Array.isArray(db.settings.webSeen)) db.settings.webSeen = [];
+      const have = new Set([...db.settings.webSeen, ...db.orders.map((o) => o.webId).filter(Boolean)]);
+      let added = 0;
+      rows.forEach((r) => {
+        if (!r.order_id || have.has(r.order_id)) return;
+        let lines = [];
+        try { lines = JSON.parse(r.lines_json || "[]"); } catch { lines = []; }
+        const post = lines.filter((l) => /^postage/i.test(String(l.name)));
+        lines = lines.filter((l) => !/^postage/i.test(String(l.name)));
+        const items = lines.map((l) => {
+          const p = db.products.find((x) => x.name.toLowerCase() === String(l.name).toLowerCase());
+          return { productId: p ? p.id : "web-" + String(l.name).toLowerCase().replace(/\W+/g, "-"), name: String(l.name), price: Number(l.price) || 0, qty: Number(l.qty) || 0 };
+        });
+        const created = r.created_at ? new Date(r.created_at) : new Date();
+        const addr = [r.address, [r.postcode, r.city].filter(Boolean).join(" ")].filter(Boolean).join(", ");
+        db.orders.push({
+          id: uid(), webId: r.order_id, code: r.order_id, customer: r.name || "Website customer", phone: r.phone || "",
+          date: preorderDate(r.preorder_by) || (isNaN(created) ? todayStr() : ymd(created)), items, status: "New", payMethod: "DuitNow QR", payStatus: "Unpaid",
+          delivery: /pickup/i.test(r.delivery) ? "Self pickup" : /sabah|sarawak/i.test(r.delivery) ? "Sabah / Sarawak" : "Semenanjung",
+          postage: post.reduce((t, l) => t + (Number(l.price) || 0) * (Number(l.qty) || 0), 0),
+          address: addr, wish: r.wish || "", tracking: "",
+          notes: ["From website", r.preorder_by ? "Pre-order, postage by " + r.preorder_by : ""].filter(Boolean).join(" · "),
+          createdAt: Date.now(),
+        });
+        have.add(r.order_id);
+        db.settings.webSeen.push(r.order_id);
+        added++;
+      });
+      if (added) { save(); rerender(); toast(`🌐 ${added} new website order${added > 1 ? "s" : ""}`); }
+      else if (!auto) toast("No new website orders");
+      autoOff = false; lastPull = Date.now(); pullProblem = "";
+    } catch (e) {
+      // A failed automatic pull stays quiet; it stops retrying until the button is tapped.
+      pullProblem = e && e.code === "no_drive" ? "no_drive" : driveError(e);
+      if (auto) { if (!(e && e.retryable)) autoOff = true; } else toast(pullProblem === "no_drive" ? "This account cannot read the orders Sheet. The owner's app adds website orders." : pullProblem);
+    } finally {
+      pulling = false; showPullLine();
+      if (btn && btn.isConnected) { btn.disabled = false; btn.textContent = label; }
+    }
+  }
+
+  async function pullProducts(btn) {
+    const id = sheetId(db.settings.productsSheet);
+    if (!id) return toast("Add your products Sheet link in Settings first");
+    btn.disabled = true;
+    try {
+      const rows = await readSheet(id);
+      let n = 0;
+      rows.forEach((r) => {
+        if (!r.name) return;
+        const pid = "p-" + (r.id || r.name.toLowerCase().replace(/\W+/g, "-"));
+        const item = { id: pid, name: r.name, price: Number(String(r.price).replace(/[^\d.]/g, "")) || 0, category: r.category || "" };
+        const i = db.products.findIndex((x) => x.id === pid);
+        i >= 0 ? (db.products[i] = { ...db.products[i], ...item }) : db.products.push(item);
+        n++;
+      });
+      save(); rerender(); toast(`${n} products updated from Sheet`);
+    } catch (e) { toast(driveError(e)); }
+    finally { if (btn.isConnected) btn.disabled = false; }
+  }
+
+  // ---------- orders ----------
+  function orders() {
+    const tabs = ["All", ...ACTIVE, "Posted", "Completed", "Cancelled"];
+    const q = ui.orderSearch.trim().toLowerCase();
+    let list = db.orders.filter((o) => ui.orderFilter === "All" || o.status === ui.orderFilter);
+    if (q) list = list.filter((o) => (o.customer + " " + o.phone + " " + o.code).toLowerCase().includes(q));
+    // active first by nearest date, then the rest newest first
+    list.sort((a, b) => {
+      const aa = ACTIVE.includes(a.status), bb = ACTIVE.includes(b.status);
+      if (aa !== bb) return aa ? -1 : 1;
+      return aa ? a.date.localeCompare(b.date) : b.date.localeCompare(a.date);
+    });
+
+    view.innerHTML = `
+      <div class="page-head"><div><h1>Orders</h1><p>Manage &amp; track order status</p></div><button class="btn primary" id="newOrder">+ New Order</button></div>
+      <p class="pull-line" id="pullLine" ${hasClaudeApi() ? "" : "hidden"}>${pullLine()}</p>
+      <div class="btn-pair" style="margin-bottom:14px"><button class="btn" id="waImport">💬 Import from WhatsApp</button><button class="btn" id="bulkRc">🧾 Add receipts</button></div>
+      <div class="tabs">${tabs.map((t) => `<button class="${t === ui.orderFilter ? "on" : ""}" data-tab="${t}">${t} ${t === "All" ? "" : `(${db.orders.filter((o) => o.status === t).length})`}</button>`).join("")}</div>
+      <input class="search" id="orderSearch" type="search" placeholder="Search name, phone or code…" value="${esc(ui.orderSearch)}" />
+      <div class="list">${list.length ? list.map(orderRow).join("") : `<div class="empty"><span class="bloom"></span>No orders here yet.</div>`}</div>
+    `;
+    $("#newOrder").onclick = () => orderForm(null);
+    $("#bulkRc").onclick = () => bulkReceipts();
+    $("#waImport").onclick = () => waImport();
+    $$("[data-tab]").forEach((b) => (b.onclick = () => { ui.orderFilter = b.dataset.tab; orders(); }));
+    const s = $("#orderSearch");
+    s.oninput = () => { ui.orderSearch = s.value; orders(); const n = $("#orderSearch"); n.focus(); n.setSelectionRange(n.value.length, n.value.length); };
+    $$("[data-order]", view).forEach((b) => (b.onclick = () => orderForm(db.orders.find((o) => o.id === b.dataset.order))));
+  }
+
+  // One tap moves an order to its next step.
+  const nextStatus = (o) => ({ New: "Making", Making: "Ready", Ready: o.delivery === "Self pickup" ? "Completed" : "Posted", Posted: "Completed" })[o.status];
+  const nextLabel = (st) => ({ Making: "🧶 Start making", Ready: "🌷 Mark ready", Posted: "📦 Mark posted", Completed: "✅ Mark completed" })[st];
+
+  function orderRow(o) {
+    const nx = nextStatus(o);
+    return `<div class="order-card"><button class="item" data-order="${o.id}">
+      <div>
+        <div class="code">${esc(o.code)} · ${esc(prettyDate(o.date))}</div>
+        <div class="title">${esc(o.customer)}</div>
+        <div class="meta">${o.phone ? esc(o.phone) + " · " : ""}${itemCount(o)} lamp${itemCount(o) === 1 ? "" : "s"}${o.delivery ? " · " + esc(o.delivery) : ""}${o.tracking ? " · 📦 " + esc(o.tracking) : ""}</div>
+        ${lampThumbs(o)}
+      </div>
+      <div class="right">
+        <span class="amt">${rm(orderTotal(o))}</span>
+        ${pill("st-" + o.status, o.status)}
+        ${pill("pay-" + o.payStatus, o.payStatus)}${hasReceipt(o) ? `<span class="rc-flag" title="Receipt saved">🧾</span>` : ""}
+      </div>
+    </button>${nx ? `<button class="next-btn" data-next="${o.id}">${nextLabel(nx)} <span aria-hidden="true">›</span></button>` : ""}</div>`;
+  }
+
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-next]");
+    if (!b) return;
+    const o = db.orders.find((x) => x.id === b.dataset.next);
+    const nx = o && nextStatus(o);
+    if (!nx) return;
+    if (nx === "Posted") return postSheet(o);
+    const prev = o.status;
+    o.status = nx;
+    save(); rerender();
+    toast(`${o.customer}: ${prev} → ${nx}`);
+  });
+
+  // Marking an order as posted: scan or paste the J&T number, save, then WhatsApp the customer.
+  function postSheet(o) {
+    openModal(`Post ${o.customer}'s order`, `
+      <div class="field"><label for="ps-track">J&amp;T tracking no.</label>
+        <div class="track-row"><input id="ps-track" value="${esc(o.tracking || "")}" placeholder="Paste or scan" autocomplete="off" />
+        <label class="btn small scan-btn" for="ps-scan">📷 Scan</label></div>
+        <input id="ps-scan" type="file" accept="image/*" hidden />
+        <div class="muted" id="ps-msg" style="font-size:.85rem">Photo of the airway bill, or a screenshot from the J&amp;T app.</div>
+      </div>
+      <div class="form-actions"><button type="button" class="btn" id="ps-skip">Post without no.</button><button type="button" class="btn primary" id="ps-save">📦 Mark posted</button></div>
+      <div id="ps-done" hidden></div>`, (root) => {
+      $("#ps-scan", root).onchange = async (e) => {
+        const file = e.target.files[0]; e.target.value = "";
+        if (!file) return;
+        const msg = $("#ps-msg", root);
+        msg.textContent = "Reading the tracking number…";
+        const res = await readTracking(file);
+        if (!root.isConnected) return;
+        if (res.no) { $("#ps-track", root).value = res.no; msg.textContent = `Found ${res.no}. Check it, then tap Mark posted.`; }
+        else msg.textContent = res.why;
+      };
+      const finish = (withNo) => {
+        o.tracking = withNo ? $("#ps-track", root).value.trim().toUpperCase() : o.tracking || "";
+        if (withNo && !o.tracking) { toast("Add the tracking number, or tap Post without no."); return; }
+        o.status = "Posted";
+        save(); rerender();
+        const wa = waLink(o.phone, waMsg(o, "posted"));
+        $("#ps-done", root).hidden = false;
+        $("#ps-done", root).innerHTML = `<p style="font-weight:700;margin:14px 0 10px">✅ ${esc(o.customer)}'s order is posted.</p>
+          ${wa ? `<a class="btn primary block" target="_blank" rel="noopener" href="${wa}">💬 WhatsApp ${esc(o.customer)} the tracking</a>` : `<p class="muted">No phone number on this order.</p>`}
+          <button type="button" class="btn block" style="margin-top:10px" id="ps-close">Done</button>`;
+        root.querySelector(".form-actions").hidden = true;
+        $("#ps-close", root).onclick = closeModal;
+      };
+      $("#ps-save", root).onclick = () => finish(true);
+      $("#ps-skip", root).onclick = () => finish(false);
+    });
+  }
+
+  // ---------- DuitNow receipts ----------
+  const hasReceipt = (o) => !!(o.receipt || o.receiptData || o.receiptRef);
+  const receiptSrc = (o) => o.receiptRef ? rcCache[o.receiptRef] || "" : o.receipt ? "/_blob/" + o.receipt : o.receiptData || "";
+
+  // Receipt pictures: one IndexedDB record per picture on this phone, and (with sync on) one
+  // encrypted row each on the server, so the order list itself stays small.
+  const rcCache = {};
+  const idb = () => new Promise((ok, fail) => {
+    const rq = indexedDB.open("nuha-receipts", 1);
+    rq.onupgradeneeded = () => rq.result.createObjectStore("rc");
+    rq.onsuccess = () => ok(rq.result);
+    rq.onerror = () => fail(rq.error);
+  });
+  async function idbDo(mode, fn) {
+    const d = await idb();
+    return new Promise((ok, fail) => {
+      const tx = d.transaction("rc", mode);
+      const out = fn(tx.objectStore("rc"));
+      tx.oncomplete = () => ok(out && out.result);
+      tx.onerror = () => fail(tx.error);
+    });
+  }
+  async function putReceipt(ref, data) { rcCache[ref] = data; try { await idbDo("readwrite", (st) => st.put(data, ref)); } catch { /* private mode */ } }
+  async function loadReceipts() {
+    try {
+      const d = await idb();
+      await new Promise((ok) => {
+        const rq = d.transaction("rc").objectStore("rc").openCursor();
+        rq.onsuccess = () => { const c = rq.result; if (c) { rcCache[c.key] = c.value; c.continue(); } else ok(); };
+        rq.onerror = () => ok();
+      });
+    } catch { /* no IndexedDB */ }
+  }
+  // Receipts saved inside an order (older backups) move to their own record.
+  async function moveInlineReceipts() {
+    let moved = 0;
+    for (const o of db.orders) {
+      if (!o.receiptData || o.receiptRef) continue;
+      const ref = "rc" + uid();
+      await putReceipt(ref, o.receiptData);
+      o.receiptRef = ref; o.receiptData = ""; o.receipt = "";
+      moved++;
+    }
+    if (moved) writeLocal();
+  }
+  const receiptThumb = (o) => hasReceipt(o)
+    ? `<button type="button" class="receipt-thumb" data-receipt aria-label="View receipt"><img src="${esc(receiptSrc(o))}" alt="" /></button>`
+    : `<span class="receipt-thumb empty">🧾</span>`;
+  // Built by hand: fetch() of a data: URL is blocked inside the Claude viewer.
+  const toBlob = async (dataUrl) => {
+    const [head, b64] = String(dataUrl).split(",");
+    const bin = atob(b64 || "");
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return new Blob([bytes], { type: (head.match(/data:([^;]+)/) || [])[1] || "image/jpeg" });
+  };
+  // Smaller copy kept inside the order when file storage is not available.
+  const compactReceipt = async (dataUrl) => {
+    try { return await shrinkPhoto(await toBlob(dataUrl), 800, true, 0.6); } catch { return dataUrl; }
+  };
+  async function storeReceipt(file) { return storeReceiptData(await shrinkPhoto(file, 1100, true)); }
+  async function storeReceiptData(data) {
+    const assets = hasClaudeApi() ? await window.claude.use("assets") : null;
+    if (!assets) { const ref = "rc" + uid(); await putReceipt(ref, await compactReceipt(data)); return { ref }; }
+    const blob = await toBlob(data);
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try { const up = await assets.upload(blob, { type: "image/jpeg" }); return { id: up.id }; }
+      catch (e) {
+        console.warn("Receipt upload failed:", e && e.code, e && e.message);
+        if (!(e && e.code === "store_unavailable") || attempt) break;
+        await new Promise((r) => setTimeout(r, 1200));
+      }
+    }
+    // File storage refused it: keep a smaller copy inside the order instead.
+    return { data: await compactReceipt(data) };
+  }
+  function viewReceipt(o) {
+    const lb = document.createElement("div");
+    lb.className = "lightbox";
+    lb.innerHTML = `<img src="${esc(receiptSrc(o))}" alt="DuitNow receipt for ${esc(o.customer)}" /><button type="button" class="btn">Close</button>`;
+    lb.onclick = () => lb.remove();
+    document.body.appendChild(lb);
+  }
+
+  // ---------- many DuitNow receipts at once ----------
+  const orderDay = (o) => (o.createdAt ? ymd(new Date(o.createdAt)) : o.date) || o.date || "";
+  const dayGap = (a, b) => (a && b ? Math.abs(parseYmd(a) - parseYmd(b)) / 86400000 : 30);
+  const firstWord = (t) => String(t || "").trim().toLowerCase().split(/\s+/)[0] || "";
+  const titleCase = (t) => String(t || "").toLowerCase().replace(/\b\w/g, (c) => c.toUpperCase()).trim();
+
+  async function readReceipt(blob) {
+    const sample = hasClaudeApi() ? await window.claude.use("sample") : null;
+    if (!sample) return { error: "local" };
+    try {
+      const r = await sample.json(
+        "This image is a Malaysian DuitNow / bank transfer receipt (screenshot). Return JSON only: " +
+        '{"amount": number in RM, "date": "YYYY-MM-DD", "payer": "name of the person who paid, as written", "reference": "transaction reference or empty string"}. ' +
+        "Use null for anything you cannot see.",
+        { images: [blob], modelTier: "quick", cache: false });
+      return { amount: Number(r && r.amount) || "", date: /^\d{4}-\d{2}-\d{2}$/.test(r && r.date) ? r.date : "", payer: (r && r.payer) || "", reference: (r && r.reference) || "" };
+    } catch (e) { return { error: e && e.code }; }
+  }
+
+  // Best unmatched order for a receipt: same total, unpaid first, closest date, same first name.
+  function guessOrder(rc, taken) {
+    const amt = Number(rc.amount);
+    if (!amt) return "";
+    const pool = db.orders.filter((o) => o.status !== "Cancelled" && !hasReceipt(o) && !taken.has(o.id) && Math.abs(orderTotal(o) - amt) < 0.01);
+    const name = firstWord(rc.payer);
+    const score = (o) => (o.payStatus === "Unpaid" ? 0 : 5) + dayGap(rc.date, orderDay(o)) - (name && String(o.customer || "").toLowerCase().includes(name) ? 3 : 0);
+    pool.sort((a, b) => score(a) - score(b));
+    return pool[0] ? pool[0].id : "";
+  }
+
+  function matchOptions(rc, sel, taken) {
+    const amt = Number(rc.amount);
+    const open = db.orders.filter((o) => o.status !== "Cancelled" && !hasReceipt(o) && (!taken.has(o.id) || o.id === sel));
+    const same = open.filter((o) => amt && Math.abs(orderTotal(o) - amt) < 0.01);
+    const others = open.filter((o) => !same.includes(o)).sort((a, b) => (b.date || "").localeCompare(a.date || "")).slice(0, 40);
+    const opt = (o, mark) => `<option value="${o.id}" ${o.id === sel ? "selected" : ""}>${mark} ${esc(o.code)} · ${esc(o.customer)} · ${rm(orderTotal(o))}</option>`;
+    return `<option value="new" ${sel === "new" ? "selected" : ""}>➕ New order from this receipt</option>
+      <option value="skip" ${sel === "skip" ? "selected" : ""}>Skip this receipt</option>
+      ${same.length ? `<optgroup label="Same amount">${same.map((o) => opt(o, "✓")).join("")}</optgroup>` : ""}
+      ${others.length ? `<optgroup label="Other orders">${others.map((o) => opt(o, "")).join("")}</optgroup>` : ""}`;
+  }
+
+  function bulkReceipts() {
+    const rows = [];
+    openModal("Add receipts", `
+      <p class="muted" style="margin:-4px 0 12px">Pick DuitNow receipts, fill in each amount, and the app matches it to an order with the same total. Receipts with no order become new orders.</p>
+      <label class="btn primary block" for="bulkFiles">🧾 Choose receipts</label>
+      <input id="bulkFiles" type="file" accept="image/*" multiple hidden />
+      <div id="bulkStatus" class="muted" style="margin:12px 0 4px;font-weight:700"></div>
+      <div id="bulkList" class="rc-list"></div>
+      <div id="bulkActions" hidden class="form-actions" style="margin-top:14px"><button type="button" class="btn" id="bulkCancel">Cancel</button><button type="button" class="btn primary" id="bulkSave">Save all</button></div>`, (root) => {
+      const list = $("#bulkList", root), status = $("#bulkStatus", root);
+      const taken = () => new Set(rows.filter((r) => r.match && r.match !== "new" && r.match !== "skip").map((r) => r.match));
+      const drawRow = (i) => {
+        const r = rows[i];
+        const el = list.querySelector(`[data-rc="${i}"]`);
+        el.innerHTML = `<img class="rc-img" src="${r.data}" alt="Receipt ${i + 1}" />
+          <div class="rc-fields">
+            ${r.reading ? `<div class="muted">Reading…</div>` : `
+            <div class="rc-grid">
+              <label>RM<input type="number" step="0.01" inputmode="decimal" data-f="amount" value="${esc(r.amount)}" /></label>
+              <label>Date<input type="date" data-f="date" value="${esc(r.date)}" /></label>
+            </div>
+            <label class="rc-payer">Paid by<input data-f="payer" value="${esc(r.payer)}" placeholder="Name on receipt" /></label>
+            <select data-f="match" aria-label="Order for this receipt">${matchOptions(r, r.match, taken())}</select>
+            ${r.note ? `<div class="muted" style="font-size:.82rem">${esc(r.note)}</div>` : ""}`}
+          </div>`;
+      };
+      const redrawAll = () => rows.forEach((_, i) => drawRow(i));
+
+      list.addEventListener("change", (e) => {
+        const box = e.target.closest("[data-rc]"); if (!box) return;
+        const r = rows[Number(box.dataset.rc)], f = e.target.dataset.f;
+        if (!f) return;
+        r[f] = e.target.value;
+        if (f === "amount" && (!r.match || r.match === "new")) { r.match = guessOrder(r, taken()) || "new"; }
+        redrawAll();
+      });
+
+      $("#bulkFiles", root).onchange = async (e) => {
+        const files = [...e.target.files]; e.target.value = "";
+        if (!files.length) return;
+        const start = rows.length;
+        for (const f of files) {
+          let data = "";
+          try { data = await shrinkPhoto(f, 1100, true); } catch { continue; }
+          rows.push({ data, amount: "", date: "", payer: "", reference: "", match: "", reading: true });
+          list.insertAdjacentHTML("beforeend", `<div class="rc-item" data-rc="${rows.length - 1}"></div>`);
+          drawRow(rows.length - 1);
+        }
+        $("#bulkActions", root).hidden = false;
+        let stopped = false;
+        for (let i = start; i < rows.length; i++) {
+          if (!root.isConnected) return;
+          const r = rows[i];
+          status.textContent = `Reading receipt ${i - start + 1} of ${rows.length - start}…`;
+          const got = stopped ? { error: "stopped" } : await readReceipt(await toBlob(r.data));
+          if (got.error) {
+            if (got.error === "rate_limited" || got.error === "not_granted" || got.error === "local") stopped = true;
+            r.note = got.error === "local" ? "Fill in the amount and date from the receipt." : "Could not read this one. Fill in the amount and date.";
+          } else Object.assign(r, got);
+          r.reading = false;
+          r.match = guessOrder(r, taken()) || "new";
+          drawRow(i);
+        }
+        redrawAll();
+        const matched = rows.filter((r) => r.match && r.match !== "new" && r.match !== "skip").length;
+        status.textContent = `${rows.length} receipt${rows.length > 1 ? "s" : ""}: ${matched} matched to orders, ${rows.filter((r) => r.match === "new").length} new. Check them, then tap Save all.`;
+      };
+
+      $("#bulkCancel", root).onclick = closeModal;
+      $("#bulkSave", root).onclick = async (e) => {
+        const btn = e.currentTarget;
+        if (rows.some((r) => r.reading)) return toast("Still reading receipts…");
+        btn.disabled = true;
+        let linked = 0, created = 0, failed = 0;
+        for (let i = 0; i < rows.length; i++) {
+          const r = rows[i];
+          if (r.match === "skip") continue;
+          btn.textContent = `Saving ${i + 1}/${rows.length}…`;
+          let stored;
+          try { stored = await storeReceiptData(r.data); } catch { failed++; continue; }
+          if (r.match && r.match !== "new") {
+            const o = db.orders.find((x) => x.id === r.match);
+            if (!o) continue;
+            o.receipt = stored.id || ""; o.receiptData = stored.data || ""; o.receiptRef = stored.ref || ""; o.payStatus = "Paid";
+            if (!o.payMethod) o.payMethod = "DuitNow QR";
+            linked++;
+          } else {
+            const amt = Number(r.amount) || 0;
+            db.orders.push({
+              id: uid(), code: (db.settings.prefix || "") + db.settings.nextNo++, customer: titleCase(r.payer) || "Customer", phone: "",
+              date: r.date || todayStr(), items: amt ? [{ productId: "receipt-only", name: "Past order (from receipt)", price: amt, qty: 1 }] : [],
+              status: "Completed", payMethod: "DuitNow QR", payStatus: "Paid", delivery: "", postage: 0, address: "", wish: "", tracking: "",
+              notes: "Added from a DuitNow receipt" + (r.reference ? " · Ref " + r.reference : ""), receipt: stored.id || "", receiptData: stored.data || "", receiptRef: stored.ref || "", createdAt: Date.now(),
+            });
+            created++;
+          }
+        }
+        save(); closeModal(); rerender();
+        toast(`🧾 ${linked} receipt${linked === 1 ? "" : "s"} added to orders, ${created} new order${created === 1 ? "" : "s"}${failed ? `, ${failed} not saved` : ""}`);
+      };
+    });
+  }
+
+  // ---------- old orders from WhatsApp ----------
+  const money = (t) => Number(String(t || "").replace(/[^\d.]/g, "")) || 0;
+  const findProduct = (name) => {
+    const n = String(name || "").trim().toLowerCase();
+    return db.products.find((x) => x.name.toLowerCase() === n) || db.products.find((x) => n.startsWith(x.name.toLowerCase()) || x.name.toLowerCase().startsWith(n));
+  };
+  const lineItem = (name, qty, unit) => {
+    const pr = findProduct(name);
+    return { productId: pr ? pr.id : "wa-" + String(name).toLowerCase().replace(/\W+/g, "-"), name: pr ? pr.name : String(name).trim(), price: unit || (pr ? pr.price : 0), qty };
+  };
+
+  // Split a WhatsApp export/copy into messages, keeping each message's date.
+  // iPhone: "[12/11/2026, 10:06:13 PM] Nuha: text"  Android: "12/11/2026, 10:06 pm - Nuha: text"
+  const WA_PREFIX = /^\[?(\d{1,2})[\/.](\d{1,2})[\/.](\d{2,4}),?\s+\d{1,2}[:.]\d{2}(?:[:.]\d{2})?\s*(?:[ap]\.?m\.?)?\]?\s*(?:-\s*)?([^:\n]{1,60}?):\s?(.*)$/i;
+  function waMessages(text) {
+    const lines = String(text).replace(/[‎‏‪-‮⁦-⁩]/g, "").replace(/\r/g, "").split("\n");
+    const out = [];
+    let cur = null;
+    for (const line of lines) {
+      const m = line.match(WA_PREFIX);
+      if (m) {
+        let y = Number(m[3]); if (y < 100) y += 2000;
+        cur = { date: `${y}-${pad(Number(m[2]))}-${pad(Number(m[1]))}`, from: m[4].trim(), text: m[5] };
+        out.push(cur);
+      } else if (cur) cur.text += "\n" + line;
+      else { cur = { date: "", from: "", text: line }; out.push(cur); }
+    }
+    return out;
+  }
+
+  // Orders sent from preciousnuha.com always start with this line.
+  const WEB_HEAD = /Hi Precious Nuha!?\s*I['’]?d love to order/i;
+  function parseWebOrder(block, date, from) {
+    const o = { items: [], postage: 0, delivery: "", address: "", wish: "", customer: "", phone: "", total: 0, code: "", date, preorder: "" };
+    const code = block.match(/\(Order\s+([A-Z]{2,}-[\w-]+)\)/i);
+    if (code) o.code = code[1];
+    for (const raw of block.split("\n")) {
+      const l = raw.trim();
+      let m;
+      if ((m = l.match(/^-\s*(.+?)\s*x\s*(\d+)\s*=\s*RM\s*([\d,.]+)\s*$/i))) {
+        const name = m[1].replace(/\s*\([^)]*\)\s*$/, "");
+        o.items.push(lineItem(name, Number(m[2]), money(m[3]) / Number(m[2])));
+      } else if ((m = l.match(/^Postage\s*\(([^)]+)\):\s*RM\s*([\d,.]+)\s*x\s*(\d+)\s*=\s*RM\s*([\d,.]+)/i))) {
+        o.delivery = /sabah|sarawak/i.test(m[1]) ? "Sabah / Sarawak" : "Semenanjung";
+        o.postage = money(m[4]);
+      } else if (/^Self pickup:\s*FREE/i.test(l) || /^Delivery:\s*Self pickup/i.test(l)) o.delivery = "Self pickup";
+      else if ((m = l.match(/^Total:\s*RM\s*([\d,.]+)/i))) o.total = money(m[1]);
+      else if ((m = l.match(/postage by\s+(.+)$/i))) o.preorder = m[1].trim();
+      else if ((m = l.match(/^Name:\s*(.*)$/i))) o.customer = m[1].trim();
+      else if ((m = l.match(/^Phone:\s*(.*)$/i))) o.phone = m[1].trim();
+      else if ((m = l.match(/^Address:\s*(.*)$/i))) o.address = m[1].trim();
+      else if ((m = l.match(/^Wish card message:\s*(.*)$/i))) o.wish = m[1].trim();
+      else if (!/^(Subtotal|Total|Payment)/i.test(l) && (m = l.match(/^([A-Za-z][^=]*?)\s*x\s*(\d+)\s*=\s*RM\s*([\d,.]+)\s*$/i))) {
+        o.items.push(lineItem(m[1], Number(m[2]), money(m[3]) / Number(m[2]))); // add-ons
+      }
+    }
+    if (!o.customer && from) o.customer = from;
+    return o;
+  }
+
+  async function claudeOrders(text) {
+    const sample = hasClaudeApi() ? await window.claude.use("sample") : null;
+    if (!sample) return { error: "local" };
+    const menu = db.products.map((p) => `${p.name} RM${p.price}`).join("; ");
+    try {
+      const r = await sample.json(
+        "You read WhatsApp chats of a Malaysian handmade flower lamp shop (Precious Nuha) and list the orders customers placed. " +
+        "Chats may be in Malay or English. Products and prices: " + menu + ". Postage is RM" + (db.settings.postSM ?? 10) + " per lamp to Semenanjung, RM" + (db.settings.postSS ?? 45) + " per lamp to Sabah/Sarawak, free for self pickup. " +
+        'Return JSON only: {"orders":[{"customer":string,"phone":string,"date":"YYYY-MM-DD or empty","items":[{"name":string,"qty":number,"price":number}],"delivery":"Semenanjung"|"Sabah / Sarawak"|"Self pickup"|"","address":string,"wish":string,"total":number,"notes":string}]}. ' +
+        "Only include real orders (skip greetings and questions). Use product names from the list when they match.\n\nCHAT:\n" + String(text).slice(0, 30000),
+        { modelTier: "default", cache: false });
+      return { orders: (r && Array.isArray(r.orders) ? r.orders : []) };
+    } catch (e) { return { error: e && e.code }; }
+  }
+
+  // iPhone exports a chat as a .zip holding _chat.txt; Android exports the .txt itself.
+  let zipLoad = null;
+  const loadZip = () => zipLoad || (zipLoad = new Promise((ok, fail) => {
+    const sc = document.createElement("script");
+    sc.src = "https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js";
+    sc.onload = () => (window.JSZip ? ok(window.JSZip) : fail());
+    sc.onerror = () => { zipLoad = null; fail(); };
+    document.head.appendChild(sc);
+  }));
+  async function chatFileText(file) {
+    const head = new Uint8Array(await file.slice(0, 2).arrayBuffer());
+    if (head[0] !== 0x50 || head[1] !== 0x4b) return file.text(); // not a zip
+    const zip = await (await loadZip()).loadAsync(file);
+    const entry = Object.values(zip.files).find((z) => /\.txt$/i.test(z.name) && !z.dir);
+    if (!entry) throw new Error("no chat");
+    return entry.async("string");
+  }
+
+  function waImport() {
+    let found = [];
+    openModal("Import from WhatsApp", `
+      <ol class="steps">
+        <li>In WhatsApp, press and hold an order message → <b>Select</b> more messages → <b>Copy</b>.<br><span class="muted">Or: open the chat → contact name → <b>Export chat</b> → Without media → save, and pick that file below.</span></li>
+        <li>Paste here, then tap <b>Read orders</b>.</li>
+      </ol>
+      <div class="field"><textarea id="waText" rows="7" placeholder="Paste WhatsApp messages here…"></textarea></div>
+      <div class="btn-pair"><label class="btn" for="waFile">📄 Pick chat file</label><button type="button" class="btn primary" id="waRead">Read orders</button></div>
+      <input id="waFile" type="file" accept=".txt,.zip,text/plain,application/zip" hidden />
+      <div id="waStatus" class="muted" style="margin:12px 0 6px;font-weight:700"></div>
+      <div id="waList" class="list"></div>
+      <div id="waSave" hidden style="margin-top:14px">
+        <div class="grid2">
+          <div class="field"><label for="waSt">Status for these</label><select id="waSt">${opts(STATUSES, "Completed")}</select></div>
+          <div class="field"><label for="waPay">Payment</label><select id="waPay">${opts(PAY_STATUS, "Paid")}</select></div>
+        </div>
+        <button type="button" class="btn primary block" id="waGo">Import</button>
+      </div>`, (root) => {
+      const status = $("#waStatus", root), list = $("#waList", root);
+      const isDup = (o) => {
+        const ph = String(o.phone || "").replace(/\D/g, "").replace(/^6?0/, "");
+        return db.orders.some((x) => (o.code && (x.code === o.code || x.webId === o.code)) ||
+          (ph && String(x.phone || "").replace(/\D/g, "").replace(/^6?0/, "") === ph && Math.abs(orderTotal(x) - (o.total || itemsTotal(o) + o.postage)) < 0.01 && dayGap(x.date, o.date) <= 3));
+      };
+      const draw = () => {
+        list.innerHTML = found.map((o, i) => `
+          <label class="wa-card ${o.dup ? "dup" : ""}">
+            <input type="checkbox" data-i="${i}" ${o.pick ? "checked" : ""} />
+            <div class="wa-body">
+              <div class="row-between"><b>${esc(o.customer || "Customer")}</b><b>${rm(o.total || itemsTotal(o) + o.postage)}</b></div>
+              <div class="meta">${esc([o.code, o.phone, o.delivery, o.date ? prettyDate(o.date) : ""].filter(Boolean).join(" · "))}</div>
+              <div class="meta">${o.items.map((it) => `${esc(it.name)} ×${it.qty}`).join(", ") || "No items found"}</div>
+              ${o.dup ? `<div class="warn-note">Looks like an order already in the app — left unticked.</div>` : ""}
+              ${o.mismatch ? `<div class="warn-note">Items add up to ${rm(itemsTotal(o) + o.postage)}, message says ${rm(o.total)}. Check after import.</div>` : ""}
+            </div>
+          </label>`).join("");
+        const n = found.filter((o) => o.pick).length;
+        $("#waSave", root).hidden = !found.length;
+        $("#waGo", root).textContent = `Import ${n} order${n === 1 ? "" : "s"}`;
+        $("#waGo", root).disabled = !n;
+      };
+      list.addEventListener("change", (e) => { const i = e.target.dataset.i; if (i != null) { found[Number(i)].pick = e.target.checked; draw(); } });
+
+      $("#waFile", root).onchange = async (e) => {
+        const f = e.target.files[0]; e.target.value = "";
+        if (!f) return;
+        try { $("#waText", root).value = await chatFileText(f); }
+        catch { toast("Could not open that file. Copy and paste the messages instead."); }
+      };
+
+      $("#waRead", root).onclick = async (e) => {
+        const text = $("#waText", root).value;
+        if (!text.trim()) return toast("Paste some messages first");
+        const btn = e.currentTarget; btn.disabled = true;
+        found = [];
+        const msgs = waMessages(text);
+        const rest = [];
+        for (const m of msgs) {
+          if (WEB_HEAD.test(m.text)) {
+            m.text.split(WEB_HEAD).slice(1).forEach((part) => found.push(parseWebOrder("Hi Precious Nuha! I'd love to order" + part, m.date, m.from)));
+          } else rest.push(m);
+        }
+        const restText = rest.map((m) => (m.date ? `[${m.date}] ${m.from}: ` : "") + m.text).join("\n").trim();
+        if (restText.length > 20 && hasClaudeApi()) {
+          status.textContent = `Found ${found.length} website order${found.length === 1 ? "" : "s"}. Asking Claude to read the rest of the chat…`;
+          const r = await claudeOrders(restText);
+          if (r.orders) r.orders.forEach((x) => {
+            const items = (x.items || []).filter((it) => it && it.name).map((it) => lineItem(it.name, Number(it.qty) || 1, Number(it.price) || 0));
+            const delivery = DELIVERY.includes(x.delivery) ? x.delivery : "";
+            const lamps = items.filter((it) => !isAddon(it)).reduce((t, it) => t + it.qty, 0);
+            found.push({ items, customer: x.customer || "", phone: x.phone || "", date: /^\d{4}-\d{2}-\d{2}$/.test(x.date) ? x.date : "", delivery,
+              postage: delivery ? postFee(delivery) * lamps : 0, address: x.address || "", wish: x.wish || "", total: Number(x.total) || 0, code: "", preorder: "", notes: x.notes || "", fromChat: true });
+          });
+          else if (r.error && r.error !== "local") toast("Claude could not read the chat messages. Website orders are still listed.");
+        }
+        found.forEach((o) => {
+          o.date = preorderDate(o.preorder) || o.date || todayStr();
+          if (!o.total) o.total = itemsTotal(o) + o.postage;
+          o.mismatch = o.items.length && Math.abs(itemsTotal(o) + o.postage - o.total) > 0.01;
+          o.dup = isDup(o);
+          o.pick = !o.dup;
+        });
+        status.textContent = found.length ? `${found.length} order${found.length === 1 ? "" : "s"} found. Untick any you don't want, then import.` : "No orders found in that text.";
+        btn.disabled = false;
+        draw();
+      };
+
+      $("#waGo", root).onclick = () => {
+        const st = $("#waSt", root).value, pay = $("#waPay", root).value;
+        let n = 0;
+        found.filter((o) => o.pick).forEach((o) => {
+          const items = o.items.length ? o.items : [{ productId: "receipt-only", name: "Past order (from WhatsApp)", price: o.total, qty: 1 }];
+          const code = o.code || (db.settings.prefix || "") + db.settings.nextNo++;
+          db.orders.push({
+            id: uid(), code, webId: o.code || undefined, customer: o.customer || "Customer", phone: o.phone, date: o.date, items,
+            status: st, payMethod: "DuitNow QR", payStatus: pay, delivery: o.delivery, postage: o.postage, address: o.address, wish: o.wish, tracking: "",
+            notes: ["Imported from WhatsApp", o.preorder ? "Postage by " + o.preorder : "", o.notes || ""].filter(Boolean).join(" · "), createdAt: Date.now(),
+          });
+          if (o.code) { if (!Array.isArray(db.settings.webSeen)) db.settings.webSeen = []; db.settings.webSeen.push(o.code); }
+          n++;
+        });
+        save(); closeModal(); rerender();
+        toast(`💬 ${n} order${n === 1 ? "" : "s"} imported`);
+      };
+    });
+  }
+
+  // ---------- J&T tracking number from a photo or screenshot ----------
+  const trackUrl = (no) => `https://www.jtexpress.my/tracking/${encodeURIComponent(no)}`;
+  const looksLikeTracking = (t) => /^[A-Z0-9]{9,20}$/.test(t) && /\d{6,}/.test(t);
+  let zxingLoad = null;
+  const loadZxing = () => zxingLoad || (zxingLoad = new Promise((ok, fail) => {
+    const sc = document.createElement("script");
+    sc.src = "https://cdn.jsdelivr.net/npm/@zxing/library@0.21.3/umd/index.min.js";
+    sc.onload = () => (window.ZXing ? ok(window.ZXing) : fail());
+    sc.onerror = () => { zxingLoad = null; fail(); };
+    document.head.appendChild(sc);
+  }));
+
+  async function readBarcode(file) {
+    const url = URL.createObjectURL(file);
+    try {
+      if ("BarcodeDetector" in window) {
+        try {
+          const img = await createImageBitmap(file);
+          const codes = await new window.BarcodeDetector().detect(img);
+          const hit = codes.map((c) => c.rawValue.trim().toUpperCase()).filter(looksLikeTracking).sort((a, b) => b.length - a.length)[0];
+          if (hit) return hit;
+        } catch { /* fall through to the library */ }
+      }
+      const Z = await loadZxing();
+      const hints = new Map([[Z.DecodeHintType.TRY_HARDER, true]]);
+      const r = await new Z.BrowserMultiFormatReader(hints).decodeFromImageUrl(url);
+      const t = String(r && r.getText ? r.getText() : "").trim().toUpperCase();
+      return looksLikeTracking(t) ? t : "";
+    } catch { return ""; } finally { URL.revokeObjectURL(url); }
+  }
+
+  async function readTracking(file) {
+    const bar = await readBarcode(file);
+    if (bar) return { no: bar, how: "barcode" };
+    // No barcode (e.g. a screenshot of the J&T app): ask Claude to read the number.
+    const sample = hasClaudeApi() ? await window.claude.use("sample") : null;
+    if (!sample) return { why: "No barcode found in that picture. Type or paste the number instead." };
+    try {
+      const lim = sample.limits ? await sample.limits() : { images: true };
+      if (!lim || !lim.images) return { why: "No barcode found in that picture. Type or paste the number instead." };
+      const out = await sample("This image is a J&T Express Malaysia airway bill or a screenshot from the J&T app. Reply with ONLY the tracking (waybill) number, with no spaces or other text. If you cannot see one, reply NONE.", { images: [file], modelTier: "quick", cache: false });
+      const t = String(out.text || "").replace(/\s+/g, "").toUpperCase();
+      return looksLikeTracking(t) ? { no: t, how: "read by Claude" } : { why: "Could not find a tracking number. Type or paste it instead." };
+    } catch (e) {
+      return { why: e && e.code === "not_granted" ? "Reading pictures was not allowed. Type or paste the number instead." : "Could not read the picture. Type or paste the number instead." };
+    }
+  }
+
+  // Ready-made WhatsApp messages, in the shop's own friendly tone.
+  function waMsg(o, kind) {
+    const shop = db.settings.business || "Precious Nuha";
+    const lines = o.items.map((i) => `- ${i.name} x ${i.qty}`).join("\n");
+    if (kind === "pay") return `Hi ${o.customer}! 🌷 Thank you for ordering with ${shop} (${o.code}).\n\n${lines}\nTotal: ${rm(orderTotal(o))}\n\nPlease make full payment via DuitNow QR and send the receipt here. Thank you 🤍`;
+    if (kind === "ready") return o.delivery === "Self pickup"
+      ? `Hi ${o.customer}! Your blooms are ready 🌷 (${o.code}). You can pick them up at Taman Sentosa, Klang. Let me know what time suits you 🤍`
+      : `Hi ${o.customer}! Your blooms are ready 🌷 (${o.code}). We'll post them out soon and send you the tracking number 🤍`;
+    return `Hi ${o.customer}! Your order ${o.code} has been posted 📦${o.tracking ? `\nTracking no: ${o.tracking}\nTrack here: ${trackUrl(o.tracking)}` : ""}\nThank you for supporting ${shop} 🤍`;
+  }
+
+  function orderForm(order, presetDate) {
+    const isNew = !order;
+    const o = order ? JSON.parse(JSON.stringify(order)) : {
+      id: uid(), code: "", customer: "", phone: "", date: presetDate || todayStr(),
+      items: db.products[0] ? [{ productId: db.products[0].id, name: db.products[0].name, price: db.products[0].price, qty: 1 }] : [],
+      status: "New", payMethod: PAY_METHODS[0], payStatus: "Unpaid", notes: "",
+      delivery: "Semenanjung", postage: 0, address: "", wish: "", tracking: "",
+    };
+    if (!o.delivery) o.delivery = "";
+    const autoPostage = () => { if (o.delivery) o.postage = postFee(o.delivery) * lampCount(o); };
+    if (isNew) autoPostage();
+
+    const productOptions = (it) => {
+      let html = db.products.map((p) => `<option value="${p.id}" ${p.id === it.productId ? "selected" : ""}>${esc(p.name)} – ${rm(p.price)}</option>`).join("");
+      if (it.productId && !db.products.some((p) => p.id === it.productId)) html = `<option value="${esc(it.productId)}" selected>${esc(it.name)} – ${rm(it.price)}</option>` + html;
+      return html;
+    };
+    const wa = waLink(o.phone);
+
+    openModal(isNew ? "New Order" : `Edit Order`, `
+      <form id="orderF" autocomplete="off">
+        ${isNew ? "" : `<div class="muted" style="margin:-8px 0 12px;font-weight:700">${esc(o.code)}</div>`}
+        <div class="field"><label for="f-customer">Customer name</label><input id="f-customer" required value="${esc(o.customer)}" placeholder="e.g. Munirah" /></div>
+        <div class="grid2">
+          <div class="field"><label for="f-phone">Phone</label><input id="f-phone" type="tel" inputmode="tel" value="${esc(o.phone)}" placeholder="01X-XXXXXXX" /></div>
+          <div class="field"><label for="f-date">Post / pickup date</label><input id="f-date" type="date" required value="${esc(o.date)}" /></div>
+        </div>
+        <div class="lbl" style="margin-bottom:6px">Delivery</div>
+        <div class="seg" id="f-delivery">${DELIVERY.map((d) => `<label><input type="radio" name="delivery" value="${esc(d)}" ${o.delivery === d ? "checked" : ""}><span>${esc(d)}${postFee(d) ? ` · RM${postFee(d)}/lamp` : " · FREE"}</span></label>`).join("")}</div>
+        <div class="field" id="addrField" ${o.delivery === "Self pickup" ? "hidden" : ""}><label for="f-address">Address</label><textarea id="f-address" rows="2" placeholder="Address, postcode, city">${esc(o.address || "")}</textarea></div>
+        <div class="row-between"><span class="lbl">Lamps &amp; add-ons</span><span class="lbl" style="width:118px">Qty</span></div>
+        <div class="line-items" id="lineItems"></div>
+        ${db.products.length ? `<button type="button" class="btn small" id="addItem">+ Add item</button>` : `<div class="muted">Add products first in <a href="#products">Products</a>.</div>`}
+        <div class="field"><label for="f-wish">Wish card message</label><textarea id="f-wish" rows="2" placeholder="Happy birthday! Love, …">${esc(o.wish || "")}</textarea></div>
+        <div style="margin-top:4px"><div class="sum-row"><span>Lamps &amp; add-ons</span><span id="subOut"></span></div><div class="sum-row"><span id="postLbl">Postage</span><span id="postOut"></span></div></div>
+        <div class="total-box"><span>Total</span><strong id="totalOut">RM0.00</strong></div>
+        <div class="lbl" style="margin-bottom:6px">Order status</div>
+        <div class="seg" id="f-status">${STATUSES.map((st) => `<label><input type="radio" name="status" value="${st}" ${o.status === st ? "checked" : ""}><span>${st}</span></label>`).join("")}</div>
+        <div class="grid2">
+          <div class="field"><label for="f-method">Payment method</label><select id="f-method">${opts(PAY_METHODS, o.payMethod)}</select></div>
+          <div class="field"><label for="f-pay">Payment status</label><select id="f-pay">${opts(PAY_STATUS, o.payStatus)}</select></div>
+        </div>
+        <div class="field"><span class="lbl">DuitNow receipt</span>
+          <div class="receipt-row"><span id="rcPrev">${receiptThumb(o)}</span>
+            <label class="btn small" for="f-receipt">🧾 ${hasReceipt(o) ? "Change receipt" : "Add receipt"}</label>
+            <input id="f-receipt" type="file" accept="image/*" hidden /></div>
+          <div class="muted" id="rcMsg" style="font-size:.85rem"></div>
+        </div>
+        <div class="field"><label for="f-track">J&amp;T tracking no.</label>
+          <div class="track-row"><input id="f-track" value="${esc(o.tracking || "")}" placeholder="Paste or scan" autocomplete="off" />
+          <label class="btn small scan-btn" for="f-scan">📷 Scan</label></div>
+          <input id="f-scan" type="file" accept="image/*" hidden />
+          <div class="muted" id="scanMsg" style="font-size:.85rem">Photo of the airway bill, or a screenshot from the J&amp;T app.</div>
+        </div>
+        <div class="field"><label for="f-notes">Notes</label><textarea id="f-notes" rows="2" placeholder="Custom colour, pickup time…">${esc(o.notes)}</textarea></div>
+        <div class="form-actions">
+          <button type="button" class="btn" id="cancelBtn">Cancel</button>
+          <button type="submit" class="btn primary">Save Order</button>
+        </div>
+        ${isNew ? "" : `${wa ? `<div class="lbl" style="margin-top:16px">WhatsApp ${esc(o.customer)}</div><div class="quick-wa">
+            <a class="btn small" target="_blank" rel="noopener" href="${waLink(o.phone, waMsg(o, "pay"))}">💳 Payment</a>
+            <a class="btn small" target="_blank" rel="noopener" href="${waLink(o.phone, waMsg(o, "ready"))}">🌷 Ready</a>
+            <a class="btn small" target="_blank" rel="noopener" href="${waLink(o.phone, waMsg(o, "posted"))}">📦 Posted</a>
+          </div>` : ""}
+          <button type="button" class="btn danger block" style="margin-top:12px" id="delOrder">Delete order</button>`}
+      </form>`, (root) => {
+      const box = $("#lineItems", root);
+      const draw = () => {
+        box.innerHTML = o.items.map((it, i) => `
+          <div class="li-row">
+            ${thumb(it, "li-thumb")}
+            <select data-i="${i}" class="li-prod" aria-label="Product">${productOptions(it)}</select>
+            <input data-i="${i}" class="li-qty" type="number" min="0" inputmode="numeric" value="${esc(it.qty)}" aria-label="Quantity" />
+            <button type="button" class="x" data-i="${i}" aria-label="Remove item">✕</button>
+          </div>`).join("") || `<div class="muted">No items yet.</div>`;
+        sums();
+      };
+      const sums = () => {
+        $("#subOut", root).textContent = rm(itemsTotal(o));
+        $("#postLbl", root).textContent = o.delivery === "Self pickup" ? "Self pickup" : `Postage${o.delivery ? " (" + o.delivery + ")" : ""}`;
+        $("#postOut", root).textContent = o.postage ? rm(o.postage) : "FREE";
+        $("#totalOut", root).textContent = rm(orderTotal(o));
+      };
+      $("#f-delivery", root).addEventListener("change", (e) => {
+        o.delivery = e.target.value; autoPostage();
+        $("#addrField", root).hidden = o.delivery === "Self pickup";
+        sums();
+      });
+      draw();
+      box.addEventListener("change", (e) => {
+        const i = Number(e.target.dataset.i);
+        if (e.target.classList.contains("li-prod")) {
+          const p = db.products.find((p) => p.id === e.target.value);
+          if (p) o.items[i] = { ...o.items[i], productId: p.id, name: p.name, price: p.price };
+          autoPostage(); draw();
+          return;
+        }
+        autoPostage(); sums();
+      });
+      box.addEventListener("input", (e) => {
+        if (e.target.classList.contains("li-qty")) {
+          o.items[Number(e.target.dataset.i)].qty = Math.max(0, Number(e.target.value) || 0);
+          autoPostage(); sums();
+        }
+      });
+      box.addEventListener("click", (e) => {
+        if (e.target.classList.contains("x")) { o.items.splice(Number(e.target.dataset.i), 1); autoPostage(); draw(); }
+      });
+      const add = $("#addItem", root);
+      if (add) add.onclick = () => { const p = db.products[0]; o.items.push({ productId: p.id, name: p.name, price: p.price, qty: 1 }); autoPostage(); draw(); };
+      $("#f-receipt", root).onchange = async (e) => {
+        const file = e.target.files[0]; e.target.value = "";
+        if (!file) return;
+        const msg = $("#rcMsg", root);
+        msg.textContent = "Saving receipt…";
+        try {
+          const r = await storeReceipt(file);
+          o.receipt = r.id || ""; o.receiptData = r.data || ""; o.receiptRef = r.ref || "";
+          $("#rcPrev", root).innerHTML = receiptThumb(o);
+          $("#f-pay", root).value = "Paid";
+          msg.textContent = "Receipt saved. Payment set to Paid — tap Save Order.";
+        } catch (err) { msg.textContent = err && err.message ? err.message : "Could not save that picture. Try again."; }
+      };
+      $("#rcPrev", root).addEventListener("click", (e) => { if (e.target.closest("[data-receipt]")) { e.preventDefault(); viewReceipt(o); } });
+      $("#f-scan", root).onchange = async (e) => {
+        const file = e.target.files[0];
+        e.target.value = "";
+        if (!file) return;
+        const msg = $("#scanMsg", root);
+        msg.textContent = "Reading the tracking number…";
+        const res = await readTracking(file);
+        if (!root.isConnected) return;
+        if (res.no) {
+          $("#f-track", root).value = res.no;
+          msg.textContent = `Found ${res.no}${res.how ? " (" + res.how + ")" : ""}. Check it, then tap Save.`;
+          const posted = $('#f-status input[value="Posted"]', root);
+          if (posted && ["New", "Making", "Ready"].includes(o.status)) posted.checked = true;
+        } else {
+          msg.textContent = res.why || "Could not find a tracking number. Type or paste it instead.";
+        }
+      };
+      $("#cancelBtn", root).onclick = closeModal;
+      const del = $("#delOrder", root);
+      if (del) del.onclick = () => {
+        ask(`Delete order ${o.code} (${o.customer})?`, "Delete", () => {
+          db.orders = db.orders.filter((x) => x.id !== o.id); save(); rerender(); toast("Order deleted");
+        });
+      };
+      $("#orderF", root).onsubmit = (e) => {
+        e.preventDefault();
+        o.customer = $("#f-customer", root).value.trim();
+        o.phone = $("#f-phone", root).value.trim();
+        o.date = $("#f-date", root).value;
+        o.status = ($("#f-status input:checked", root) || {}).value || o.status;
+        o.payMethod = $("#f-method", root).value;
+        o.payStatus = $("#f-pay", root).value;
+        o.notes = $("#f-notes", root).value.trim();
+        o.address = o.delivery === "Self pickup" ? "" : $("#f-address", root).value.trim();
+        o.wish = $("#f-wish", root).value.trim();
+        o.tracking = $("#f-track", root).value.trim();
+        if (o.tracking && o.status !== "Completed" && o.status !== "Cancelled") o.status = o.status === "Ready" || o.status === "Making" || o.status === "New" ? "Posted" : o.status;
+        o.items = o.items.filter((i) => Number(i.qty) > 0);
+        if (!o.customer || !o.date) return toast("Name and date are required");
+        if (isNew) {
+          o.code = (db.settings.prefix || "") + db.settings.nextNo++;
+          o.createdAt = Date.now();
+          db.orders.push(o);
+        } else {
+          db.orders[db.orders.findIndex((x) => x.id === o.id)] = o;
+        }
+        save(); closeModal(); rerender(); toast(isNew ? `Order ${o.code} added` : "Order saved");
+      };
+    });
+  }
+
+  // ---------- calendar ----------
+  function calendar() {
+    const now = new Date();
+    if (!ui.calMonth) ui.calMonth = new Date(now.getFullYear(), now.getMonth(), 1);
+    const y = ui.calMonth.getFullYear(), m = ui.calMonth.getMonth();
+    const first = new Date(y, m, 1).getDay();
+    const days = new Date(y, m + 1, 0).getDate();
+    const today = todayStr();
+    const byDate = {};
+    db.orders.forEach((o) => (byDate[o.date] ||= []).push(o));
+
+    let cells = DOW.map((d) => `<div class="cal-dow">${d.toUpperCase()}</div>`).join("");
+    for (let i = 0; i < first; i++) cells += `<div class="cal-cell blank"></div>`;
+    for (let d = 1; d <= days; d++) {
+      const key = `${y}-${pad(m + 1)}-${pad(d)}`;
+      const list = (byDate[key] || []).filter((o) => o.status !== "Cancelled");
+      cells += `<button class="cal-cell ${key === today ? "is-today" : ""} ${key === ui.calSel ? "sel" : ""}" data-day="${key}" aria-label="${d} ${MONTHS_FULL[m]}, ${list.length} orders">
+        <span class="dn">${d}</span>
+        ${list.slice(0, 2).map((o) => `<span class="cal-chip st-${o.status}">${esc(o.customer)}</span>`).join("")}
+        ${list.length > 2 ? `<span class="cal-more">+${list.length - 2} more</span>` : ""}
+      </button>`;
+    }
+    const sel = (byDate[ui.calSel] || []).slice().sort((a, b) => a.customer.localeCompare(b.customer));
+
+    view.innerHTML = `
+      <div class="page-head"><div><h1>Calendar</h1><p>Postage &amp; pickup schedule</p></div></div>
+      <div class="cal-nav">
+        <button class="btn" id="prevM" aria-label="Previous month">‹</button>
+        <div class="month">${MONTHS_FULL[m]} ${y}</div>
+        <button class="btn" id="nextM" aria-label="Next month">›</button>
+        <button class="btn today" id="todayM">Today</button>
+      </div>
+      <div class="card" style="padding:10px"><div class="cal-grid">${cells}</div></div>
+      <section class="card day-list">
+        <div class="row-between"><h3>${esc(prettyDate(ui.calSel))}</h3><button class="btn small primary" id="addOnDay">+ Order</button></div>
+        <div class="list" style="margin-top:12px">${sel.length ? sel.map(orderRow).join("") : `<div class="empty"><span class="bloom"></span>No orders on this day.</div>`}</div>
+      </section>`;
+    $("#prevM").onclick = () => { ui.calMonth = new Date(y, m - 1, 1); calendar(); };
+    $("#nextM").onclick = () => { ui.calMonth = new Date(y, m + 1, 1); calendar(); };
+    $("#todayM").onclick = () => { ui.calMonth = null; ui.calSel = todayStr(); calendar(); };
+    $$("[data-day]").forEach((b) => (b.onclick = () => { ui.calSel = b.dataset.day; rerender(); }));
+    $("#addOnDay").onclick = () => orderForm(null, ui.calSel);
+    $$("[data-order]", view).forEach((b) => (b.onclick = () => orderForm(db.orders.find((o) => o.id === b.dataset.order))));
+  }
+
+  // ---------- generic simple CRUD (products / inventory / expenses) ----------
+  function simpleForm({ title, item, fields, onSave, onDelete }) {
+    openModal(title, `<form id="simpleF" autocomplete="off">
+        ${fields.map((f) => `<div class="field"><label for="s-${f.key}">${esc(f.label)}</label>${
+          f.type === "photo" ? `<div class="photo-pick"><span id="s-${f.key}-prev">${thumb(item, "prod-photo")}</span>
+            <label class="btn small" for="s-${f.key}">📷 ${item[f.key] ? "Change photo" : "Add photo"}</label>
+            ${item[f.key] ? `<button type="button" class="btn small" id="s-${f.key}-rm">Remove</button>` : ""}
+            <input id="s-${f.key}" type="file" accept="image/*" hidden /></div>`
+          : f.options ? `<select id="s-${f.key}">${opts(f.options, item[f.key])}</select>`
+          : `<input id="s-${f.key}" type="${f.type || "text"}" ${f.type === "number" ? 'step="any" inputmode="decimal"' : ""} ${f.required ? "required" : ""} value="${esc(item[f.key])}" placeholder="${esc(f.placeholder || "")}" />`}</div>`).join("")}
+        <div class="form-actions"><button type="button" class="btn" id="sCancel">Cancel</button><button class="btn primary">Save</button></div>
+        ${onDelete ? `<button type="button" class="btn danger block" style="margin-top:12px" id="sDel">Delete</button>` : ""}
+      </form>`, (root) => {
+      const photos = {};
+      fields.filter((f) => f.type === "photo").forEach((f) => {
+        const show = (src) => { $(`#s-${f.key}-prev`, root).innerHTML = thumb({ img: src }, "prod-photo"); };
+        $(`#s-${f.key}`, root).onchange = async (e) => {
+          const file = e.target.files[0];
+          if (!file) return;
+          try { photos[f.key] = await shrinkPhoto(file); show(photos[f.key]); } catch { toast("Could not open that picture"); }
+        };
+        const rmb = $(`#s-${f.key}-rm`, root);
+        if (rmb) rmb.onclick = () => { photos[f.key] = ""; show(""); };
+      });
+      $("#sCancel", root).onclick = closeModal;
+      if (onDelete) $("#sDel", root).onclick = () => ask("Delete this item?", "Delete", () => { onDelete(); save(); rerender(); toast("Deleted"); });
+      $("#simpleF", root).onsubmit = (e) => {
+        e.preventDefault();
+        const out = { ...item };
+        fields.forEach((f) => {
+          if (f.type === "photo") { if (f.key in photos) out[f.key] = photos[f.key]; return; }
+          const v = $(`#s-${f.key}`, root).value; out[f.key] = f.type === "number" ? Number(v) || 0 : v.trim();
+        });
+        onSave(out); save(); closeModal(); rerender(); toast("Saved");
+      };
+    });
+  }
+
+  function crudPage({ title, sub, addLabel, list, row, form, extra = "" }) {
+    view.innerHTML = `
+      <div class="page-head"><div><h1>${title}</h1><p>${sub}</p></div><button class="btn primary" id="addBtn">${addLabel}</button></div>${extra}
+      <div class="list">${list.length ? list.map((x) => `<button class="item ${row(x).cls || ""}" data-id="${x.id}">${row(x).html}</button>`).join("") : `<div class="empty"><span class="bloom"></span>Nothing here yet.</div>`}</div>`;
+    $("#addBtn").onclick = () => form(null);
+    $$("[data-id]", view).forEach((b) => (b.onclick = () => form(list.find((x) => x.id === b.dataset.id))));
+  }
+
+  function products() {
+    const sold = {};
+    db.orders.filter((o) => o.status !== "Cancelled").forEach((o) => o.items.forEach((i) => (sold[i.productId] = (sold[i.productId] || 0) + Number(i.qty))));
+    crudPage({
+      title: "Products", sub: "Your blooms & prices", addLabel: "+ Product",
+      extra: db.settings.productsSheet ? `<button class="btn block" id="pullProd" style="margin-bottom:14px">🔄 Update from products Sheet</button>` : "",
+      list: db.products,
+      row: (p) => ({ cls: "with-photo", html: `${thumb(p, "prod-photo")}<div>${p.category ? `<div class="cat">${esc(p.category)}</div>` : ""}<div class="title">${esc(p.name)}</div><div class="meta">${sold[p.id] || 0} sold</div></div><div class="right"><span class="amt">${rm(p.price)}</span></div>` }),
+      form: (p) => simpleForm({
+        title: p ? "Edit Product" : "New Product",
+        item: p || { id: uid(), name: "", price: "", category: "LED" },
+        fields: [{ key: "img", label: "Photo", type: "photo" }, { key: "name", label: "Name", required: true, placeholder: "e.g. Pink Daisy" }, { key: "category", label: "Type", options: ["LED", "USB + LED", "LED · Big size", "Custom", "Add-on"] }, { key: "price", label: "Price (RM)", type: "number", required: true }],
+        onSave: (x) => { const i = db.products.findIndex((y) => y.id === x.id); i >= 0 ? (db.products[i] = x) : db.products.push(x); },
+        onDelete: p && (() => { db.products = db.products.filter((y) => y.id !== p.id); }),
+      }),
+    });
+    const pp = $("#pullProd");
+    if (pp) pp.onclick = () => pullProducts(pp);
+  }
+
+  function inventory() {
+    const list = [...db.inventory].sort((a, b) => (Number(a.qty) <= Number(a.min) ? 0 : 1) - (Number(b.qty) <= Number(b.min) ? 0 : 1) || a.name.localeCompare(b.name));
+    crudPage({
+      title: "Supplies", sub: "Materials & packaging stock", addLabel: "+ Item",
+      list,
+      row: (i) => {
+        const low = Number(i.qty) <= Number(i.min);
+        return { cls: low ? "low" : "", html: `<div><div class="title">${esc(i.name)}</div><div class="meta">Min ${esc(i.min)} ${esc(i.unit)}</div></div><div class="right"><span class="amt" ${low ? 'style="color:var(--red)"' : ""}>${esc(i.qty)} ${esc(i.unit)}</span>${low ? pill("pay-Unpaid", "Restock") : ""}</div>` };
+      },
+      form: (i) => simpleForm({
+        title: i ? "Edit Stock" : "New Stock Item",
+        item: i || { id: uid(), name: "", qty: "", unit: "pcs", min: "" },
+        fields: [
+          { key: "name", label: "Name", required: true, placeholder: "e.g. Pipe cleaner (pink)" },
+          { key: "qty", label: "Quantity in stock", type: "number", required: true },
+          { key: "unit", label: "Unit", placeholder: "kg, pcs, pack…" },
+          { key: "min", label: "Alert when at or below", type: "number" },
+        ],
+        onSave: (x) => { const k = db.inventory.findIndex((y) => y.id === x.id); k >= 0 ? (db.inventory[k] = x) : db.inventory.push(x); },
+        onDelete: i && (() => { db.inventory = db.inventory.filter((y) => y.id !== i.id); }),
+      }),
+    });
+  }
+
+  function expenses() {
+    const list = [...db.expenses].sort((a, b) => b.date.localeCompare(a.date));
+    const monthKey = todayStr().slice(0, 7);
+    const total = db.expenses.filter((e) => e.date.slice(0, 7) === monthKey).reduce((t, e) => t + Number(e.amount || 0), 0);
+    crudPage({
+      title: "Expenses", sub: `This month: ${rm(total)}`, addLabel: "+ Expense",
+      list,
+      row: (e) => ({ html: `<div><div class="code">${esc(prettyDate(e.date))}</div><div class="title">${esc(e.desc)}</div><div class="meta">${esc(e.category)}</div></div><div class="right"><span class="amt">${rm(e.amount)}</span></div>` }),
+      form: (e) => simpleForm({
+        title: e ? "Edit Expense" : "New Expense",
+        item: e || { id: uid(), date: todayStr(), desc: "", category: EXP_CATS[0], amount: "" },
+        fields: [
+          { key: "date", label: "Date", type: "date", required: true },
+          { key: "desc", label: "Description", required: true, placeholder: "e.g. Pipe cleaner & LED" },
+          { key: "category", label: "Category", options: EXP_CATS },
+          { key: "amount", label: "Amount (RM)", type: "number", required: true },
+        ],
+        onSave: (x) => { const k = db.expenses.findIndex((y) => y.id === x.id); k >= 0 ? (db.expenses[k] = x) : db.expenses.push(x); },
+        onDelete: e && (() => { db.expenses = db.expenses.filter((y) => y.id !== e.id); }),
+      }),
+    });
+  }
+
+  // ---------- monthly report ----------
+  const monthKeyOf = (d) => ymd(d).slice(0, 7);
+  function monthStats(key) {
+    const orders = db.orders.filter((o) => o.status !== "Cancelled" && (o.date || "").slice(0, 7) === key);
+    const sales = orders.reduce((t, o) => t + orderTotal(o), 0);
+    const postage = orders.reduce((t, o) => t + (Number(o.postage) || 0), 0);
+    const exps = db.expenses.filter((e) => (e.date || "").slice(0, 7) === key);
+    const expenses = exps.reduce((t, e) => t + Number(e.amount || 0), 0);
+    const lamps = {};
+    orders.forEach((o) => o.items.filter((i) => !isAddon(i)).forEach((i) => {
+      const k = i.name;
+      lamps[k] = lamps[k] || { name: i.name, item: i, qty: 0, amount: 0 };
+      lamps[k].qty += Number(i.qty) || 0; lamps[k].amount += (Number(i.qty) || 0) * (Number(i.price) || 0);
+    }));
+    const unpaid = orders.filter((o) => o.payStatus === "Unpaid");
+    const byDelivery = {};
+    orders.forEach((o) => { const d = o.delivery || "Not set"; byDelivery[d] = (byDelivery[d] || 0) + 1; });
+    const byCat = {};
+    exps.forEach((e) => { byCat[e.category] = (byCat[e.category] || 0) + Number(e.amount || 0); });
+    return {
+      orders, sales, postage, expenses, profit: sales - postage - expenses,
+      lampsSold: Object.values(lamps).reduce((t, l) => t + l.qty, 0),
+      top: Object.values(lamps).sort((a, b) => b.qty - a.qty || b.amount - a.amount),
+      unpaid, unpaidTotal: unpaid.reduce((t, o) => t + orderTotal(o), 0), byDelivery, byCat,
+    };
+  }
+  const change = (now, before, lowerIsBetter = false) => {
+    if (!before && !now) return `<span class="chg flat">—</span>`;
+    if (!before) return `<span class="chg up">new</span>`;
+    const pct = Math.round(((now - before) / Math.abs(before)) * 100);
+    const good = lowerIsBetter ? pct < 0 : pct > 0, bad = lowerIsBetter ? pct > 0 : pct < 0;
+    const size = Math.abs(pct) >= 1000 ? `${Math.round(Math.abs(now / before))}×` : `${Math.abs(pct)}%`;
+    return `<span class="chg ${good ? "up" : bad ? "down" : "flat"}">${pct > 0 ? "▲" : pct < 0 ? "▼" : "•"} ${size}</span>`;
+  };
+
+  function report() {
+    if (!ui.repMonth) ui.repMonth = new Date(new Date().getFullYear(), new Date().getMonth(), 1);
+    const m = ui.repMonth, key = monthKeyOf(m);
+    const prevD = new Date(m.getFullYear(), m.getMonth() - 1, 1);
+    const a = monthStats(key), b = monthStats(monthKeyOf(prevD));
+    const maxQty = Math.max(1, ...a.top.map((l) => l.qty));
+    view.innerHTML = `
+      <div class="page-head"><div><h1>Report</h1><p>How the month went</p></div></div>
+      <div class="cal-nav">
+        <button class="btn" id="rPrev" aria-label="Previous month">‹</button>
+        <div class="month">${MONTHS_FULL[m.getMonth()]} ${m.getFullYear()}</div>
+        <button class="btn" id="rNext" aria-label="Next month">›</button>
+      </div>
+      <div class="stats">
+        <div class="stat" style="--c:var(--pink)"><div class="label">Sales</div><div class="value">${rm(a.sales)}</div><div class="sub">${change(a.sales, b.sales)} vs ${MONTHS[prevD.getMonth()]}</div></div>
+        <div class="stat" style="--c:var(--green)"><div class="label">Profit</div><div class="value">${rm(a.profit)}</div><div class="sub">${change(a.profit, b.profit)} vs ${MONTHS[prevD.getMonth()]}</div></div>
+        <div class="stat" style="--c:var(--yellow)"><div class="label">Lamps sold</div><div class="value">${a.lampsSold}</div><div class="sub">${a.orders.length} orders · ${change(a.lampsSold, b.lampsSold)}</div></div>
+        <div class="stat" style="--c:var(--red)"><div class="label">Expenses</div><div class="value">${rm(a.expenses)}</div><div class="sub">${change(a.expenses, b.expenses, true)} vs ${MONTHS[prevD.getMonth()]}</div></div>
+      </div>
+      <section class="card">
+        <h3>🏆 Best-selling lamps</h3>
+        ${a.top.length ? `<div class="rank">${a.top.slice(0, 8).map((l, i) => `
+          <div class="rank-row">${thumb(l.item)}<div class="rank-body"><div class="row-between"><span class="rank-name">${i + 1}. ${esc(l.name)}</span><span class="amt">${l.qty} sold</span></div>
+            <div class="bar"><span style="width:${Math.round((l.qty / maxQty) * 100)}%"></span></div><div class="meta">${rm(l.amount)}</div></div></div>`).join("")}</div>`
+          : `<div class="empty"><span class="bloom"></span>No lamps sold this month yet.</div>`}
+      </section>
+      <section class="card">
+        <h3>Money</h3>
+        <div class="kv"><span>Sales (incl. postage)</span><b>${rm(a.sales)}</b></div>
+        <div class="kv"><span>Postage collected</span><b>− ${rm(a.postage)}</b></div>
+        <div class="kv"><span>Expenses</span><b>− ${rm(a.expenses)}</b></div>
+        ${Object.entries(a.byCat).map(([c, v]) => `<div class="kv sub"><span>${esc(c)}</span><span>${rm(v)}</span></div>`).join("")}
+        <div class="kv total"><span>Profit</span><b>${rm(a.profit)}</b></div>
+        <p class="muted" style="font-size:.85rem;margin:8px 0 0">Profit leaves out postage, since it is paid on to J&amp;T.</p>
+      </section>
+      <section class="card">
+        <h3>Still to collect</h3>
+        ${a.unpaid.length ? `<p style="margin:6px 0 10px"><b>${rm(a.unpaidTotal)}</b> from ${a.unpaid.length} unpaid order${a.unpaid.length > 1 ? "s" : ""}</p>
+          <div class="list">${a.unpaid.map(orderRow).join("")}</div>` : `<p class="muted">Everyone has paid this month 🤍</p>`}
+      </section>
+      <section class="card">
+        <h3>Delivery</h3>
+        ${Object.keys(a.byDelivery).length ? Object.entries(a.byDelivery).map(([d, n]) => `<div class="kv"><span>${esc(d)}</span><b>${n} order${n > 1 ? "s" : ""}</b></div>`).join("") : `<p class="muted">No orders this month.</p>`}
+      </section>`;
+    $("#rPrev").onclick = () => { ui.repMonth = prevD; report(); };
+    $("#rNext").onclick = () => { ui.repMonth = new Date(m.getFullYear(), m.getMonth() + 1, 1); report(); };
+    $$("[data-order]", view).forEach((el) => (el.onclick = () => orderForm(db.orders.find((o) => o.id === el.dataset.order))));
+  }
+
+  // ---------- customers ----------
+  const custKey = (o) => { const d = String(o.phone || "").replace(/\D/g, "").replace(/^6?0/, "0"); return d.length >= 9 ? "p" + d : "n" + (o.customer || "").trim().toLowerCase(); };
+  function customerList() {
+    const map = new Map();
+    db.orders.filter((o) => o.status !== "Cancelled").forEach((o) => {
+      const k = custKey(o);
+      const c = map.get(k) || { key: k, name: o.customer, phone: o.phone, orders: [], total: 0, lamps: 0, last: "" };
+      c.orders.push(o); c.total += orderTotal(o); c.lamps += lampCount(o);
+      if ((o.date || "") >= c.last) { c.last = o.date || ""; c.name = o.customer || c.name; if (o.phone) c.phone = o.phone; }
+      map.set(k, c);
+    });
+    return [...map.values()];
+  }
+  function customers() {
+    const q = (ui.custSearch || "").trim().toLowerCase();
+    const sort = ui.custSort || "total";
+    let list = customerList();
+    if (q) list = list.filter((c) => (c.name + " " + c.phone).toLowerCase().includes(q));
+    list.sort((a, b) => sort === "recent" ? b.last.localeCompare(a.last) : sort === "orders" ? b.orders.length - a.orders.length || b.total - a.total : b.total - a.total);
+    const repeat = customerList().filter((c) => c.orders.length > 1).length;
+    view.innerHTML = `
+      <div class="page-head"><div><h1>Customers</h1><p>${customerList().length} customers · ${repeat} came back again</p></div></div>
+      <div class="tabs">${[["total", "Top spend"], ["orders", "Most orders"], ["recent", "Recent"]].map(([k, l]) => `<button class="${k === sort ? "on" : ""}" data-sort="${k}">${l}</button>`).join("")}</div>
+      <input class="search" id="custSearch" type="search" placeholder="Search name or phone…" value="${esc(ui.custSearch || "")}" />
+      <div class="list">${list.length ? list.map((c) => `
+        <button class="item" data-cust="${esc(c.key)}">
+          <div><div class="title">${esc(c.name)} ${c.orders.length > 1 ? `<span class="pill st-Ready">♥ ${c.orders.length}× customer</span>` : ""}</div>
+            <div class="meta">${c.phone ? esc(c.phone) + " · " : ""}${c.lamps} lamp${c.lamps === 1 ? "" : "s"} · last ${esc(prettyDate(c.last))}</div></div>
+          <div class="right"><span class="amt">${rm(c.total)}</span><span class="meta">${c.orders.length} order${c.orders.length > 1 ? "s" : ""}</span></div>
+        </button>`).join("") : `<div class="empty"><span class="bloom"></span>No customers yet.</div>`}</div>`;
+    $$("[data-sort]").forEach((b) => (b.onclick = () => { ui.custSort = b.dataset.sort; customers(); }));
+    const s = $("#custSearch");
+    s.oninput = () => { ui.custSearch = s.value; customers(); const n = $("#custSearch"); n.focus(); n.setSelectionRange(n.value.length, n.value.length); };
+    $$("[data-cust]").forEach((b) => (b.onclick = () => customerSheet(customerList().find((c) => c.key === b.dataset.cust))));
+  }
+  function customerSheet(c) {
+    if (!c) return;
+    const wa = waLink(c.phone, `Hi ${c.name}! 🌷 `);
+    const fav = {};
+    c.orders.forEach((o) => o.items.filter((i) => !isAddon(i)).forEach((i) => (fav[i.name] = (fav[i.name] || 0) + Number(i.qty || 0))));
+    const favs = Object.entries(fav).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([n, q]) => `${esc(n)} ×${q}`).join(", ");
+    openModal(c.name, `
+      <div class="kv"><span>Phone</span><b>${esc(c.phone || "—")}</b></div>
+      <div class="kv"><span>Total spent</span><b>${rm(c.total)}</b></div>
+      <div class="kv"><span>Orders</span><b>${c.orders.length}</b></div>
+      <div class="kv"><span>Favourites</span><b style="text-align:right">${favs || "—"}</b></div>
+      ${wa ? `<a class="btn primary block" style="margin:14px 0" target="_blank" rel="noopener" href="${wa}">💬 WhatsApp ${esc(c.name)}</a>` : ""}
+      <div class="lbl" style="margin:10px 0 8px">Orders</div>
+      <div class="list">${[...c.orders].sort((a, b) => (b.date || "").localeCompare(a.date || "")).map(orderRow).join("")}</div>`, (root) => {
+      $$("[data-order]", root).forEach((el) => (el.onclick = () => orderForm(db.orders.find((o) => o.id === el.dataset.order))));
+    });
+  }
+
+  // ---------- settings ----------
+  function settings() {
+    const s = db.settings;
+    view.innerHTML = `
+      <div class="page-head"><div><h1>Settings</h1><p>Business info &amp; backup</p></div></div>
+      <form class="card" id="setF">
+        <div class="field"><label for="st-b">Business name</label><input id="st-b" value="${esc(s.business)}" required /></div>
+        <div class="field"><label for="st-o">Your name</label><input id="st-o" value="${esc(s.owner)}" /></div>
+        <div class="grid2">
+          <div class="field"><label for="st-p">Order code prefix</label><input id="st-p" value="${esc(s.prefix)}" /></div>
+          <div class="field"><label for="st-n">Next number</label><input id="st-n" type="number" value="${esc(s.nextNo)}" /></div>
+        </div>
+        <div class="grid2">
+          <div class="field"><label for="st-sm">Postage Semenanjung (RM/lamp)</label><input id="st-sm" type="number" inputmode="decimal" value="${esc(s.postSM ?? 10)}" /></div>
+          <div class="field"><label for="st-ss">Postage Sabah/Sarawak (RM/lamp)</label><input id="st-ss" type="number" inputmode="decimal" value="${esc(s.postSS ?? 45)}" /></div>
+        </div>
+        <div class="field"><label for="st-os">Website orders Sheet (link)</label><input id="st-os" value="${esc(s.ordersSheet || "")}" placeholder="https://docs.google.com/spreadsheets/d/…" /></div>
+        <div class="field"><label for="st-ps">Products Sheet (link)</label><input id="st-ps" value="${esc(s.productsSheet || "")}" placeholder="https://docs.google.com/spreadsheets/d/…" /></div>
+        <button class="btn primary block">Save settings</button>
+      </form>
+      <section class="card">
+        <h3>Wallpaper</h3>
+        <p class="muted" style="margin:4px 0 12px">The background behind every page.</p>
+        <div class="seg" id="wallSeg">${WALLS.map(([k, l]) => `<label><input type="radio" name="wall" value="${k}" ${(s.wall || "bloom") === k ? "checked" : ""}><span>${l}</span></label>`).join("")}</div>
+        <div id="wallPhoto" ${(s.wall || "bloom") === "photo" ? "" : "hidden"}>
+          <div class="photo-pick">
+            ${s.wallImg ? `<img class="wall-prev" src="${esc(s.wallImg)}" alt="Current wallpaper" />` : ""}
+            <label class="btn small" for="wallFile">📷 ${s.wallImg ? "Change photo" : "Choose photo"}</label>
+            <input id="wallFile" type="file" accept="image/*" hidden />
+          </div>
+          <p class="muted" style="font-size:.85rem;margin:8px 0 0">The photo is softened so text stays easy to read.</p>
+        </div>
+      </section>
+      ${syncCardHtml()}
+      <section class="card">
+        <h3>Backup</h3>
+        <p class="muted">Orders are saved on this phone${syncCfg.code ? " and synced" : ""}. Export a backup file now and then, and keep it somewhere safe. Import restores a backup file.</p>
+        <div class="form-actions"><button class="btn" id="exp">⬇️ Export</button><label class="btn" for="imp">⬆️ Import</label></div>
+        <input type="file" id="imp" accept="application/json,.json" hidden />
+      </section>
+      <section class="card">
+        <h3>Danger zone</h3>
+        <div class="form-actions"><button class="btn danger" id="wipe">Erase all</button></div>
+      </section>`;
+    bindSyncCard();
+    $("#wallSeg").onchange = (e) => {
+      s.wall = e.target.value;
+      $("#wallPhoto").hidden = s.wall !== "photo";
+      if (s.wall === "photo" && !s.wallImg) { $("#wallFile").click(); return; }
+      save(); applyWall();
+    };
+    $("#wallFile").onchange = async (e) => {
+      const f = e.target.files[0]; e.target.value = "";
+      if (!f) return;
+      try { s.wallImg = await shrinkPhoto(f, 1000, true, 0.7); s.wall = "photo"; save(); applyWall(); settings(); toast("Wallpaper updated"); }
+      catch { toast("Could not open that picture"); }
+    };
+    $("#setF").onsubmit = (e) => {
+      e.preventDefault();
+      s.business = $("#st-b").value.trim() || "My Shop";
+      s.owner = $("#st-o").value.trim();
+      s.prefix = $("#st-p").value.trim();
+      s.nextNo = Number($("#st-n").value) || s.nextNo;
+      s.postSM = Number($("#st-sm").value) || 0;
+      s.postSS = Number($("#st-ss").value) || 0;
+      s.ordersSheet = $("#st-os").value.trim();
+      s.productsSheet = $("#st-ps").value.trim();
+      save(); refreshBrand(); toast("Settings saved");
+    };
+    $("#exp").onclick = async () => {
+      const filename = `${(s.business || "backup").replace(/\W+/g, "-").toLowerCase()}-${todayStr()}.json`;
+      const json = JSON.stringify(withReceipts(), null, 2);
+      if (hasClaudeApi()) {
+        const dl = await window.claude.use("downloads");
+        if (!dl) return toast("Export is not available here");
+        try { await dl.save({ filename, data: json }); toast("Backup saved"); } catch (err) { if (err && err.code !== "declined") toast("Could not save the backup"); }
+        return;
+      }
+      const blob = new Blob([json], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = filename;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    };
+    $("#imp").onchange = async (e) => {
+      const f = e.target.files[0];
+      if (!f) return;
+      try {
+        const data = JSON.parse(await f.text());
+        if (!data || !Array.isArray(data.orders) || !data.settings) throw new Error("bad");
+        e.target.value = "";
+        ask("Replace all current data with this backup?", "Restore", async () => {
+          db = { ...emptyDb(), ...data };
+          await moveInlineReceipts();
+          save(); route(); toast("Backup restored");
+        });
+      } catch { toast("That file is not a valid backup"); }
+    };
+    $("#wipe").onclick = () => {
+      ask("Erase ALL orders, products, stock and expenses? This cannot be undone.", "Erase all", () => {
+        db = { settings: { ...s, nextNo: 1001 }, products: [], inventory: [], expenses: [], orders: [] };
+        save(); route(); toast("All data erased");
+      });
+    };
+  }
+
+
+  // ---------- sync (2 phones) ----------
+  // Same scheme as the other shop apps: the whole order book is encrypted on the phone
+  // (AES-GCM, key made from the sync code) and stored in this site's Cloudflare D1 (api/sync).
+  // Each record carries _u (last change time); deleted records leave tombstones; phones merge
+  // record by record and the newest change wins. Receipt pictures are separate encrypted rows.
+  const SYNC_STORE = STORE_KEY + ".sync";
+  const CODE_ABC = "ABCDEFGHJKMNPQRSTUVWXYZ23456789";
+  let syncCfg = (() => { try { return JSON.parse(localStorage.getItem(SYNC_STORE)) || {}; } catch { return {}; } })();
+  const syncState = { busy: false, again: false, error: "", timer: null };
+  let snap = null;
+  let syncKeyCache = null;
+  const saveSyncCfg = () => { try { localStorage.setItem(SYNC_STORE, JSON.stringify(syncCfg)); } catch { /* ignore */ } };
+
+  const recJson = (r) => { const c = { ...r }; delete c._u; return JSON.stringify(c); };
+  function snapshot() {
+    const m = {};
+    COLS.forEach((c) => (db[c] || []).forEach((r) => { m[c + ":" + r.id] = recJson(r); }));
+    m.settings = JSON.stringify(db.settings);
+    return m;
+  }
+  function stampChanges() {
+    if (!snap) { snap = snapshot(); return; }
+    const now = Date.now(), cur = snapshot();
+    db._del = db._del || {};
+    COLS.forEach((c) => (db[c] || []).forEach((r) => { if (snap[c + ":" + r.id] !== cur[c + ":" + r.id]) r._u = now; }));
+    if (snap.settings !== cur.settings) db.settingsU = now;
+    Object.keys(snap).forEach((k) => { if (k !== "settings" && !(k in cur)) db._del[k] = now; });
+    const cutoff = now - 120 * 86400000; // forget tombstones after 120 days
+    Object.keys(db._del).forEach((k) => { if (db._del[k] < cutoff) delete db._del[k]; });
+    snap = cur;
+  }
+  const codeNo = (code, prefix) => String(code || "").startsWith(prefix) ? parseInt(String(code).slice(prefix.length), 10) || 0 : 0;
+  function mergeDb(a, b) {
+    const out = { ...a };
+    const del = { ...(b._del || {}) };
+    Object.entries(a._del || {}).forEach(([k, t]) => { del[k] = Math.max(del[k] || 0, t); });
+    COLS.forEach((c) => {
+      const m = new Map();
+      [...(b[c] || []), ...(a[c] || [])].forEach((r) => { const o = m.get(r.id); if (!o || (r._u || 0) >= (o._u || 0)) m.set(r.id, r); });
+      out[c] = [...m.values()].filter((r) => !(del[c + ":" + r.id] >= (r._u || 0)));
+    });
+    out._del = del;
+    const sa = a.settingsU || 0, sb = b.settingsU || 0;
+    out.settings = { ...emptyDb().settings, ...(sb > sa ? b.settings : a.settings) };
+    out.settingsU = Math.max(sa, sb);
+    out.settings.webSeen = [...new Set([...((a.settings || {}).webSeen || []), ...((b.settings || {}).webSeen || [])])];
+    // Never hand out an order number the other phone already used.
+    const pre = out.settings.prefix || "";
+    const used = out.orders.map((o) => codeNo(o.code, pre));
+    out.settings.nextNo = Math.max(Number(a.settings && a.settings.nextNo) || 0, Number(b.settings && b.settings.nextNo) || 0, used.length ? Math.max(...used) + 1 : 0);
+    // Two phones offline can give the same number: the later order gets the next free one.
+    const seen = new Set(), renum = [];
+    [...out.orders].sort((x, y) => (x.createdAt || 0) - (y.createdAt || 0) || String(x.id).localeCompare(String(y.id))).forEach((o) => {
+      if (!codeNo(o.code, pre)) return;
+      if (!seen.has(o.code)) { seen.add(o.code); return; }
+      const fixed = { ...o, code: pre + out.settings.nextNo++, _u: Date.now() };
+      seen.add(fixed.code); renum.push(`${o.code} → ${fixed.code}`);
+      out.orders = out.orders.map((x) => (x.id === o.id ? fixed : x));
+    });
+    if (renum.length) { out.settingsU = Date.now(); syncState.renum = renum; }
+    return out;
+  }
+
+  const b64 = (buf) => { let s = ""; const u = new Uint8Array(buf); for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000)); return btoa(s); };
+  const unb64 = (s) => Uint8Array.from(atob(s), (ch) => ch.charCodeAt(0));
+  const normCode = (c) => String(c || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+  const fmtCode = (c) => normCode(c).replace(/(.{4})(?=.)/g, "$1-");
+  const newCode = () => Array.from(crypto.getRandomValues(new Uint8Array(16)), (x) => CODE_ABC[x % CODE_ABC.length]).join("");
+  const hex = async (text) => Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text))), (x) => x.toString(16).padStart(2, "0")).join("");
+  async function syncKeys(code) {
+    const norm = normCode(code);
+    if (syncKeyCache && syncKeyCache.code === norm) return syncKeyCache;
+    const enc = new TextEncoder();
+    const id = await hex("nuha-sync-id:" + norm);
+    const base = await crypto.subtle.importKey("raw", enc.encode(norm), "PBKDF2", false, ["deriveKey"]);
+    const key = await crypto.subtle.deriveKey({ name: "PBKDF2", salt: enc.encode("nuha-sync-salt-v1"), iterations: 150000, hash: "SHA-256" }, base, { name: "AES-GCM", length: 256 }, false, ["encrypt", "decrypt"]);
+    syncKeyCache = { code: norm, id, key };
+    return syncKeyCache;
+  }
+  async function streamBytes(bytes, stream) { return new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(stream)).arrayBuffer()); }
+  async function sealData(key, obj) {
+    let bytes = new TextEncoder().encode(JSON.stringify(obj)), tag = "p";
+    if (typeof CompressionStream !== "undefined") { bytes = await streamBytes(bytes, new CompressionStream("gzip")); tag = "z"; }
+    const iv = crypto.getRandomValues(new Uint8Array(12));
+    const ct = await crypto.subtle.encrypt({ name: "AES-GCM", iv }, key, bytes);
+    return `v1.${tag}.${b64(iv)}.${b64(ct)}`;
+  }
+  async function openData(key, str) {
+    const [v, tag, iv, ct] = String(str).split(".");
+    if (v !== "v1") throw new Error("format");
+    let bytes = new Uint8Array(await crypto.subtle.decrypt({ name: "AES-GCM", iv: unb64(iv) }, key, unb64(ct)));
+    if (tag === "z") {
+      if (typeof DecompressionStream === "undefined") throw new Error("This browser is too old to sync");
+      bytes = await streamBytes(bytes, new DecompressionStream("gzip"));
+    }
+    return JSON.parse(new TextDecoder().decode(bytes));
+  }
+  const jsonOk = (res) => /json/.test(res.headers.get("content-type") || "") && res.status !== 503;
+
+  // Receipt pictures: upload the ones this phone has, fetch the ones it is missing.
+  async function syncReceipts(code, key) {
+    syncCfg.up = syncCfg.up || {};
+    const refs = [...new Set(db.orders.map((o) => o.receiptRef).filter(Boolean))];
+    let got = 0;
+    for (const ref of refs) {
+      const id = await hex("nuha-rc:" + normCode(code) + ":" + ref);
+      if (rcCache[ref] && !syncCfg.up[ref]) {
+        const put = await fetch(`api/sync/${id}`, { method: "PUT", headers: { "content-type": "application/json" }, body: JSON.stringify({ base: 0, data: await sealData(key, { img: rcCache[ref] }) }) });
+        if (put.ok || put.status === 409) syncCfg.up[ref] = 1;
+      } else if (!rcCache[ref]) {
+        const res = await fetch(`api/sync/${id}`, { cache: "no-store" });
+        if (res.ok) {
+          const j = await res.json();
+          try { const d = await openData(key, j.data); if (d && d.img) { await putReceipt(ref, d.img); syncCfg.up[ref] = 1; got++; } } catch { /* skip a bad picture */ }
+        }
+      }
+    }
+    if (got) rerender();
+  }
+
+  function scheduleSync(ms = 2500) {
+    if (!syncCfg.code) return;
+    clearTimeout(syncState.timer);
+    syncState.timer = setTimeout(() => syncNow(), ms);
+  }
+  async function syncNow(manual = false) {
+    if (!syncCfg.code || loading) return false;
+    if (!navigator.onLine) { syncState.error = "No internet. Will sync when online."; paintSync(); return false; }
+    if (syncState.busy) { syncState.again = true; return false; }
+    syncState.busy = true; paintSync();
+    let ok = false;
+    try {
+      const { id, key } = await syncKeys(syncCfg.code);
+      for (let attempt = 0; attempt < 4; attempt++) {
+        const res = await fetch(`api/sync/${id}`, { cache: "no-store" });
+        if (!jsonOk(res)) throw new Error("Sync server not set up yet");
+        if (!res.ok && res.status !== 404) throw new Error("Sync server error " + res.status);
+        const j = await res.json();
+        const remote = j.data ? await openData(key, j.data) : null;
+        const merged = remote ? mergeDb(db, remote) : db;
+        if (JSON.stringify(merged) !== JSON.stringify(db)) {
+          db = merged; writeLocal(); snap = snapshot();
+          if ($("#modalWrap").hidden) rerender();
+        }
+        if (remote && JSON.stringify(remote) === JSON.stringify(merged)) { syncCfg.rev = j.rev; ok = true; break; }
+        const put = await fetch(`api/sync/${id}`, { method: "PUT", headers: { "content-type": "application/json" }, body: JSON.stringify({ base: j.rev || 0, data: await sealData(key, merged) }) });
+        if (put.status === 409) continue; // the other phone saved first: merge again
+        if (!put.ok) throw new Error(put.status === 413 ? "Data too large to sync" : "Sync server error " + put.status);
+        syncCfg.rev = (await put.json()).rev;
+        ok = true; break;
+      }
+      if (!ok) throw new Error("Please try again shortly");
+      await syncReceipts(syncCfg.code, key);
+      syncCfg.last = Date.now(); syncState.error = "";
+      saveSyncCfg();
+      if (syncState.renum) { toast(`Order numbers changed: ${syncState.renum.join(", ")}`); syncState.renum = null; }
+      else if (manual) toast("Synced ✓");
+    } catch (e) {
+      syncState.error = e && e.name === "OperationError" ? "Wrong sync code" : (e && e.message) || "Sync failed";
+      if (manual) toast(syncState.error);
+    } finally {
+      syncState.busy = false; paintSync();
+      if (syncState.again) { syncState.again = false; scheduleSync(500); }
+    }
+    return ok;
+  }
+  function syncStatusText() {
+    if (!syncCfg.code) return "Off";
+    if (syncState.busy) return "Syncing…";
+    if (syncState.error) return syncState.error;
+    if (!syncCfg.last) return "Not synced yet";
+    const mins = Math.round((Date.now() - syncCfg.last) / 60000);
+    return mins < 1 ? "Synced just now ✓" : mins < 60 ? `Synced ${mins} min ago ✓` : `Synced ${prettyDate(ymd(new Date(syncCfg.last)))}`;
+  }
+  function paintSync() { const el = document.getElementById("syncStatus"); if (el) el.textContent = syncStatusText(); }
+
+  function syncCardHtml() {
+    if (!syncCfg.code) return `<section class="card">
+        <h3>Sync 2 phones</h3>
+        <p class="muted" style="margin:4px 0 12px">Use the app on 2 phones. Orders added on one phone appear on the other. Everything is encrypted on the phone before it is sent.</p>
+        <div class="btn-pair"><button type="button" class="btn primary" id="syncStart">Turn on sync</button><button type="button" class="btn" id="syncJoin">I have a sync code</button></div>
+        <p class="muted" style="font-size:.85rem;margin:10px 0 0"><b>First phone</b> (the one with your orders): tap Turn on sync. <b>Second phone</b>: tap I have a sync code and type the code from the first phone.</p>
+      </section>`;
+    return `<section class="card">
+        <h3>Sync 2 phones</h3>
+        <div class="kv"><span>Status</span><b id="syncStatus">${esc(syncStatusText())}</b></div>
+        <div class="kv"><span>Sync code</span><b style="font-family:monospace">${esc(fmtCode(syncCfg.code).replace(/[A-Z0-9](?=.{5})/g, "•"))}</b></div>
+        <p class="muted" style="font-size:.85rem;margin:8px 0 12px">Keep the code private: anyone with it can see the orders.</p>
+        <div class="btn-pair"><button type="button" class="btn primary" id="syncRun">Sync now</button><button type="button" class="btn" id="syncShow">Show code</button></div>
+        <button type="button" class="btn danger block" id="syncOff">Turn off sync on this phone</button>
+      </section>`;
+  }
+  function showSyncCode(first) {
+    openModal(first ? "Sync is on ✓" : "Sync code", `
+      ${first ? `<p class="muted" style="margin:0 0 12px">On the second phone, open Nuha Orders → Settings → Sync 2 phones → <b>I have a sync code</b>, and type this code.</p>` : ""}
+      <div style="font-family:monospace;font-size:1.5rem;font-weight:800;text-align:center;letter-spacing:2px;padding:14px;border-radius:16px;background:var(--cream)">${esc(fmtCode(syncCfg.code))}</div>
+      <p class="muted" style="margin:12px 0">Keep this code somewhere safe (Notes, or WhatsApp to yourself). A new phone needs it to get the orders back.</p>
+      <button type="button" class="btn primary block" id="codeShare">Save / share code</button>`, (root) => {
+      $("#codeShare", root).onclick = () => {
+        const text = `Nuha Orders sync code: ${fmtCode(syncCfg.code)}\nKeep this code private.`;
+        if (navigator.share) navigator.share({ text }).catch(() => {});
+        else if (navigator.clipboard) navigator.clipboard.writeText(fmtCode(syncCfg.code)).then(() => toast("Code copied ✓"), () => toast(fmtCode(syncCfg.code)));
+      };
+    });
+  }
+  function bindSyncCard() {
+    const start = $("#syncStart");
+    if (start) start.onclick = async () => {
+      start.disabled = true; start.textContent = "Turning on…";
+      syncCfg = { code: newCode(), rev: 0 }; saveSyncCfg();
+      const ok = await syncNow();
+      if (!ok) { const err = syncState.error; syncCfg = {}; saveSyncCfg(); syncState.error = ""; settings(); return toast(err || "Sync failed"); }
+      settings(); showSyncCode(true);
+    };
+    const join = $("#syncJoin");
+    if (join) join.onclick = () => openModal("Connect sync", `
+        <p class="muted" style="margin:0 0 12px">On the first phone: Settings → Sync 2 phones → <b>Show code</b>. Type that code here.</p>
+        <div class="field"><label for="joinCode">Sync code</label><input id="joinCode" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX" style="font-family:monospace;text-transform:uppercase" /></div>
+        <p class="muted" style="margin:-4px 0 12px;font-size:.85rem">Orders on this phone are merged with the first phone's orders.</p>
+        <button type="button" class="btn primary block" id="joinGo">Connect</button>`, (root) => {
+      const go = $("#joinGo", root);
+      go.onclick = async () => {
+        const code = normCode($("#joinCode", root).value);
+        if (code.length !== 16) return toast("The code has 16 letters and numbers");
+        go.disabled = true; go.textContent = "Connecting…";
+        const fail = (msg) => { go.disabled = false; go.textContent = "Connect"; toast(msg); };
+        try {
+          const { id } = await syncKeys(code);
+          const r = await fetch(`api/sync/${id}`, { cache: "no-store" });
+          if (!jsonOk(r)) return fail("Sync server not set up yet");
+          if (r.status === 404) return fail("Code not found. Please check the code.");
+          if (!r.ok) return fail("Sync server error " + r.status);
+        } catch { return fail("Could not connect. Check the internet."); }
+        syncCfg = { code, rev: 0 }; saveSyncCfg();
+        const ok = await syncNow();
+        if (!ok) { const err = syncState.error; syncCfg = {}; saveSyncCfg(); syncState.error = ""; return fail(err || "Sync failed"); }
+        closeModal(); location.hash = "#dashboard"; route(); toast("Connected ✓ Orders synced");
+      };
+    });
+    const run = $("#syncRun"); if (run) run.onclick = () => syncNow(true);
+    const show = $("#syncShow"); if (show) show.onclick = () => showSyncCode(false);
+    const off = $("#syncOff");
+    if (off) off.onclick = () => ask("Turn off sync on this phone? Orders on this phone stay, but stop syncing.", "Turn off", () => {
+      syncCfg = {}; saveSyncCfg(); syncState.error = ""; settings(); toast("Sync turned off on this phone");
+    });
+  }
+  // A backup file holds the receipt pictures too, so it restores fully on any phone.
+  const withReceipts = () => ({ ...db, orders: db.orders.map((o) => (o.receiptRef ? { ...o, receiptData: rcCache[o.receiptRef] || "", receiptRef: "" } : o)) });
+
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) scheduleSync(300); });
+  window.addEventListener("online", () => scheduleSync(300));
+  setInterval(() => { if (!document.hidden) syncNow(); }, 60000);
+  setInterval(paintSync, 30000);
+
+  route();
+  boot();
+  if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
+  if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+})();
+
+</script>
+
+</body></html>
