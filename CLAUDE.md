@@ -19,7 +19,8 @@ the "Pick up here" section after each finished task.
 | `faq.html` | Default FAQ (uses settings tab prices/date) or Sheet `faq` tab |
 | `terms.html` | Before you buy / Terms & Care (decorative mood lamp disclaimer) |
 | `testimoni/` | Reviews: 4 built-in WhatsApp testimonials or Sheet `testimoni` tab |
-| `orders/` | Nadia's order app (Home Screen) |
+| `orders/` | Home Screen page that still opens the old order app in Claude (switch it once Nadia has moved) |
+| `nuha-app/` | **Nuha Orders** PWA on Cloudflare (`nuhaorders.pages.dev`): order app moved out of Claude, D1 sync, see its README |
 | `orders-sheet/` | Apps Script that saves each website order to the "Precious Nuha Orders" Sheet |
 
 ## Data (Google Sheet `1-wnqefDebKtjV0jvCL7RW9KRSHVJ_56WMuBDDaMshDk`, shared view-only)
@@ -55,6 +56,10 @@ the "Pick up here" section after each finished task.
   script, so change it in every page (index, catalogue, faq, terms, testimoni) together.
 
 ## Pick up here
+- Order app moved to Cloudflare: https://nuhaorders.pages.dev (`nuha-app/`, project `nuhaorders`, root dir
+  `nuha-app`, D1 `mikaskitchen-sync` shared because the account hit the 10-database limit). Nadia's data
+  (51 orders, 18 products, 7 receipts) exported to a backup file for her to Import; old Claude app unchanged.
+  Next: Nadia imports + turns on sync, then point `orders/` Home Screen page to the new app.
 - Cloudflare Pages copy: https://preciousnuha.pages.dev (project `preciousnuha`, account cilikthrive, Git-linked to
   `main`, auto-deploys on merge). preciousnuha.com stays on GitHub Pages.
 - Done: Enchanted Garden phase 1 (theme in `assets/garden.css`, new home, header + menu, catalogue collections).
