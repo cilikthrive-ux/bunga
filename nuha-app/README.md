@@ -15,6 +15,11 @@ Moved out of the Claude artifact so it runs on its own link.
 - Sync: `kedai-manis-v1.sync` holds the 16-letter code; the whole order book and each receipt are
   AES-GCM encrypted on the phone before upload. The server never sees the code or readable data.
 - Backup (Settings → Export) includes receipt pictures; Import restores it on any phone.
-- Not available outside Claude: reading website orders from the private orders Sheet, reading
-  receipts/tracking numbers from pictures with AI, AI reading of free-text WhatsApp chats.
-  Barcode scanning, website-order WhatsApp messages and the public products Sheet still work.
+## Smart features (Settings → Smart features → app key)
+- `functions/api/web-orders.js`: website orders from the private orders Sheet, through the Apps Script
+  `doGet` in `orders-sheet/Code.gs` (script property `READ_KEY`). Secrets: `ORDERS_URL`, `ORDERS_KEY`.
+- `functions/api/ai.js`: Claude API reads DuitNow receipts, J&T airway bills and WhatsApp chats
+  (structured JSON output, effort low, server-side refusal fallback). Secret: `ANTHROPIC_API_KEY`
+  (added by the owner in the Cloudflare dashboard); optional `AI_MODEL` (default `claude-opus-5-5`).
+- Both check the `x-app-key` header against the secret `APP_KEY`. The key is saved in the app
+  settings, so it syncs (encrypted) to the second phone.

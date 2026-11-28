@@ -60,6 +60,9 @@ the "Pick up here" section after each finished task.
   `nuha-app`, D1 `mikaskitchen-sync` shared because the account hit the 10-database limit). Nadia's data
   (51 orders, 18 products, 7 receipts) exported to a backup file for her to Import; old Claude app unchanged.
   Next: Nadia imports + turns on sync, then point `orders/` Home Screen page to the new app.
+- Smart features in the new app (website orders via Apps Script `doGet` + READ_KEY, AI via `api/ai`): Cloudflare
+  secrets APP_KEY/ORDERS_KEY/ORDERS_URL are set. Waiting on the user: new Code.gs version + READ_KEY script
+  property, ANTHROPIC_API_KEY secret in Cloudflare, app key typed in the app.
 - Cloudflare Pages copy: https://preciousnuha.pages.dev (project `preciousnuha`, account cilikthrive, Git-linked to
   `main`, auto-deploys on merge). preciousnuha.com stays on GitHub Pages.
 - Done: Enchanted Garden phase 1 (theme in `assets/garden.css`, new home, header + menu, catalogue collections).
