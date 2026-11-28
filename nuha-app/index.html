@@ -937,7 +937,7 @@ body.is-demo .demo-note { display: block; }
         : { headers: { "x-app-key": db.settings.appKey.trim() }, cache: "no-store" });
     } catch { throw { code: "local", message: "No internet. Try again when online." }; }
     const j = /json/.test(res.headers.get("content-type") || "") ? await res.json().catch(() => null) : null;
-    if (!res.ok || !j) throw { code: "local", message: (j && j.error) || "The app's server did not answer (" + res.status + ")" };
+    if (!res.ok || !j) throw { code: "local", status: res.status, message: (j && j.error) || "The app's server did not answer (" + res.status + ")" };
     return j;
   }
   const ai = (task, extra) => server("api/ai", { task, ...extra }).then((j) => j.result);
@@ -2246,7 +2246,7 @@ body.is-demo .demo-note { display: block; }
       if (key) {
         const before = s.appKey; s.appKey = key;
         try { await server("api/web-orders"); }
-        catch (err) { if (/key/i.test(err && err.message)) { s.appKey = before; return toast(err.message); } }
+        catch (err) { if (err && err.status === 401) { s.appKey = before; return toast(err.message); } }
       } else s.appKey = "";
       save(); settings(); toast(key ? "Smart features on ✓" : "Smart features off");
       if (key) pullWebOrders(null, true);
