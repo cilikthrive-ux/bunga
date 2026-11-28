@@ -767,7 +767,7 @@ body.is-demo .demo-note { display: block; }
     loading = false;
     route();
     if (!cloud) { paintSync(); scheduleSync(800); }
-    if (hasClaudeApi()) {
+    if (hasClaudeApi() || hasServer()) {
       pullWebOrders(null, true);
       setInterval(() => { if (document.visibilityState === "visible") pullWebOrders(null, true); }, 120000);
       document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") pullWebOrders(null, true); });
@@ -926,6 +926,23 @@ body.is-demo .demo-note { display: block; }
       <line x1="0" x2="${W}" y1="${base}" y2="${base}" style="stroke:var(--line)"/>${bars}</svg>`;
   }
 
+  // ---------- smart features through this site's own server (api/ai, api/web-orders) ----------
+  // Outside Claude the app asks its Cloudflare functions instead; they need the shop's app key
+  // (Settings → Smart features), which syncs to the second phone with the rest of the settings.
+  const hasServer = () => !hasClaudeApi() && !!(db.settings.appKey || "").trim();
+  async function server(path, body) {
+    let res;
+    try {
+      res = await fetch(path, body ? { method: "POST", headers: { "content-type": "application/json", "x-app-key": db.settings.appKey.trim() }, body: JSON.stringify(body) }
+        : { headers: { "x-app-key": db.settings.appKey.trim() }, cache: "no-store" });
+    } catch { throw { code: "local", message: "No internet. Try again when online." }; }
+    const j = /json/.test(res.headers.get("content-type") || "") ? await res.json().catch(() => null) : null;
+    if (!res.ok || !j) throw { code: "local", status: res.status, message: (j && j.error) || "The app's server did not answer (" + res.status + ")" };
+    return j;
+  }
+  const ai = (task, extra) => server("api/ai", { task, ...extra }).then((j) => j.result);
+  const blobToDataUrl = (blob) => new Promise((ok, fail) => { const r = new FileReader(); r.onload = () => ok(r.result); r.onerror = fail; r.readAsDataURL(blob); });
+
   // ---------- Google Sheet sync (website orders + product list) ----------
   // Runs only inside Claude: reads the viewer's Google Drive through the connector.
   const DRIVE = "Google Drive";
@@ -1002,8 +1019,8 @@ body.is-demo .demo-note { display: block; }
   // and whenever the button is tapped. Nothing can run while the app is closed.
   let pulling = false, autoOff = false, lastPull = 0, pullProblem = "";
   const pullLine = () => {
-    if (!hasClaudeApi()) return "";
-    if (!sheetId(db.settings.ordersSheet)) return `🌐 Website orders: add the Sheet link in <a href="#shop">Settings</a>`;
+    if (!hasClaudeApi() && !hasServer()) return "";
+    if (hasClaudeApi() && !sheetId(db.settings.ordersSheet)) return `🌐 Website orders: add the Sheet link in <a href="#shop">Settings</a>`;
     if (pulling) return "🌐 Checking website orders…";
     if (pullProblem === "no_drive") return `🌐 Website orders are added when the owner (the Google account with the orders Sheet) opens this app · <button type="button" class="link-btn" data-pull>Check now</button>`;
     if (pullProblem) return `🌐 <span class="warn-note">${esc(pullProblem)}</span> · <button type="button" class="link-btn" data-pull>Try again</button>`;
@@ -1022,13 +1039,13 @@ body.is-demo .demo-note { display: block; }
 
   async function pullWebOrders(btn, auto = false) {
     const id = sheetId(db.settings.ordersSheet);
-    if (!id) { if (!auto) { toast("Add your orders Sheet link in Settings first"); location.hash = "#shop"; } return; }
+    if (!hasServer() && !id) { if (!auto) { toast(hasClaudeApi() ? "Add your orders Sheet link in Settings first" : "Add the app key in Settings → Smart features first"); location.hash = "#shop"; } return; }
     if (pulling || (auto && autoOff)) return;
     pulling = true; showPullLine();
     const label = btn ? btn.textContent : "";
     if (btn) { btn.disabled = true; btn.textContent = "Pulling…"; }
     try {
-      const rows = await readSheet(id);
+      const rows = hasServer() ? (await server("api/web-orders")).orders : await readSheet(id);
       // Remember every website order ever pulled, so one deleted in the app is not pulled again.
       if (!Array.isArray(db.settings.webSeen)) db.settings.webSeen = [];
       const have = new Set([...db.settings.webSeen, ...db.orders.map((o) => o.webId).filter(Boolean)]);
@@ -1106,7 +1123,7 @@ body.is-demo .demo-note { display: block; }
 
     view.innerHTML = `
       <div class="page-head"><div><h1>Orders</h1><p>Manage &amp; track order status</p></div><button class="btn primary" id="newOrder">+ New Order</button></div>
-      <p class="pull-line" id="pullLine" ${hasClaudeApi() ? "" : "hidden"}>${pullLine()}</p>
+      <p class="pull-line" id="pullLine" ${pullLine() ? "" : "hidden"}>${pullLine()}</p>
       <div class="btn-pair" style="margin-bottom:14px"><button class="btn" id="waImport">💬 Import from WhatsApp</button><button class="btn" id="bulkRc">🧾 Add receipts</button></div>
       <div class="tabs">${tabs.map((t) => `<button class="${t === ui.orderFilter ? "on" : ""}" data-tab="${t}">${t} ${t === "All" ? "" : `(${db.orders.filter((o) => o.status === t).length})`}</button>`).join("")}</div>
       <input class="search" id="orderSearch" type="search" placeholder="Search name, phone or code…" value="${esc(ui.orderSearch)}" />
@@ -1286,6 +1303,12 @@ body.is-demo .demo-note { display: block; }
 
   async function readReceipt(blob) {
     const sample = hasClaudeApi() ? await window.claude.use("sample") : null;
+    if (!sample && hasServer()) {
+      try {
+        const r = await ai("receipt", { image: await blobToDataUrl(blob) });
+        return { amount: Number(r && r.amount) || "", date: /^\d{4}-\d{2}-\d{2}$/.test(r && r.date) ? r.date : "", payer: (r && r.payer) || "", reference: (r && r.reference) || "" };
+      } catch (e) { return { error: "server", message: e && e.message }; }
+    }
     if (!sample) return { error: "local" };
     try {
       const r = await sample.json(
@@ -1323,7 +1346,7 @@ body.is-demo .demo-note { display: block; }
   function bulkReceipts() {
     const rows = [];
     openModal("Add receipts", `
-      <p class="muted" style="margin:-4px 0 12px">Pick DuitNow receipts, fill in each amount, and the app matches it to an order with the same total. Receipts with no order become new orders.</p>
+      <p class="muted" style="margin:-4px 0 12px">Pick DuitNow receipts. ${hasClaudeApi() || hasServer() ? "The app reads the amount, date and name" : "Fill in each amount"}, and matches each one to an order with the same total. Receipts with no order become new orders.</p>
       <label class="btn primary block" for="bulkFiles">🧾 Choose receipts</label>
       <input id="bulkFiles" type="file" accept="image/*" multiple hidden />
       <div id="bulkStatus" class="muted" style="margin:12px 0 4px;font-weight:700"></div>
@@ -1485,8 +1508,12 @@ body.is-demo .demo-note { display: block; }
 
   async function claudeOrders(text) {
     const sample = hasClaudeApi() ? await window.claude.use("sample") : null;
-    if (!sample) return { error: "local" };
     const menu = db.products.map((p) => `${p.name} RM${p.price}`).join("; ");
+    if (!sample && hasServer()) {
+      try { const r = await ai("chat", { text: String(text).slice(0, 60000), menu, postSM: db.settings.postSM ?? 10, postSS: db.settings.postSS ?? 45 }); return { orders: (r && Array.isArray(r.orders) ? r.orders : []) }; }
+      catch (e) { return { error: "server", message: e && e.message }; }
+    }
+    if (!sample) return { error: "local" };
     try {
       const r = await sample.json(
         "You read WhatsApp chats of a Malaysian handmade flower lamp shop (Precious Nuha) and list the orders customers placed. " +
@@ -1580,8 +1607,8 @@ body.is-demo .demo-note { display: block; }
           } else rest.push(m);
         }
         const restText = rest.map((m) => (m.date ? `[${m.date}] ${m.from}: ` : "") + m.text).join("\n").trim();
-        if (restText.length > 20 && hasClaudeApi()) {
-          status.textContent = `Found ${found.length} website order${found.length === 1 ? "" : "s"}. Asking Claude to read the rest of the chat…`;
+        if (restText.length > 20 && (hasClaudeApi() || hasServer())) {
+          status.textContent = `Found ${found.length} website order${found.length === 1 ? "" : "s"}. Reading the rest of the chat…`;
           const r = await claudeOrders(restText);
           if (r.orders) r.orders.forEach((x) => {
             const items = (x.items || []).filter((it) => it && it.name).map((it) => lineItem(it.name, Number(it.qty) || 1, Number(it.price) || 0));
@@ -1590,7 +1617,7 @@ body.is-demo .demo-note { display: block; }
             found.push({ items, customer: x.customer || "", phone: x.phone || "", date: /^\d{4}-\d{2}-\d{2}$/.test(x.date) ? x.date : "", delivery,
               postage: delivery ? postFee(delivery) * lamps : 0, address: x.address || "", wish: x.wish || "", total: Number(x.total) || 0, code: "", preorder: "", notes: x.notes || "", fromChat: true });
           });
-          else if (r.error && r.error !== "local") toast("Claude could not read the chat messages. Website orders are still listed.");
+          else if (r.error && r.error !== "local") toast((r.message || "The chat messages could not be read") + ". Website orders are still listed.");
         }
         found.forEach((o) => {
           o.date = preorderDate(o.preorder) || o.date || todayStr();
@@ -1660,6 +1687,13 @@ body.is-demo .demo-note { display: block; }
     if (bar) return { no: bar, how: "barcode" };
     // No barcode (e.g. a screenshot of the J&T app): ask Claude to read the number.
     const sample = hasClaudeApi() ? await window.claude.use("sample") : null;
+    if (!sample && hasServer()) {
+      try {
+        const r = await ai("tracking", { image: await shrinkPhoto(file, 1600, true, 0.8) });
+        const t = String((r && r.tracking) || "").replace(/\s+/g, "").toUpperCase();
+        return looksLikeTracking(t) ? { no: t, how: "read by AI" } : { why: "Could not find a tracking number. Type or paste it instead." };
+      } catch (e) { return { why: (e && e.message) || "Could not read the picture. Type or paste the number instead." }; }
+    }
     if (!sample) return { why: "No barcode found in that picture. Type or paste the number instead." };
     try {
       const lim = sample.limits ? await sample.limits() : { images: true };
@@ -2186,6 +2220,13 @@ body.is-demo .demo-note { display: block; }
           <p class="muted" style="font-size:.85rem;margin:8px 0 0">The photo is softened so text stays easy to read.</p>
         </div>
       </section>
+      ${hasClaudeApi() ? "" : `<form class="card" id="smartF">
+        <h3>Smart features</h3>
+        <p class="muted" style="margin:4px 0 12px">With the app key, the app brings in website orders by itself, reads DuitNow receipts and J&amp;T tracking numbers from pictures, and reads orders from WhatsApp chats.</p>
+        <div class="field"><label for="st-key">App key</label><input id="st-key" type="password" autocomplete="off" value="${esc(s.appKey || "")}" placeholder="Paste the app key" /></div>
+        <button class="btn primary block">${s.appKey ? "Save key" : "Turn on"}</button>
+        ${s.appKey ? `<p class="muted" style="font-size:.85rem;margin:10px 0 0">On ✓ The key also goes to your second phone when sync is on.</p>` : ""}
+      </form>`}
       ${syncCardHtml()}
       <section class="card">
         <h3>Backup</h3>
@@ -2198,6 +2239,18 @@ body.is-demo .demo-note { display: block; }
         <div class="form-actions"><button class="btn danger" id="wipe">Erase all</button></div>
       </section>`;
     bindSyncCard();
+    const smart = $("#smartF");
+    if (smart) smart.onsubmit = async (e) => {
+      e.preventDefault();
+      const key = $("#st-key").value.trim();
+      if (key) {
+        const before = s.appKey; s.appKey = key;
+        try { await server("api/web-orders"); }
+        catch (err) { if (err && err.status === 401) { s.appKey = before; return toast(err.message); } }
+      } else s.appKey = "";
+      save(); settings(); toast(key ? "Smart features on ✓" : "Smart features off");
+      if (key) pullWebOrders(null, true);
+    };
     $("#wallSeg").onchange = (e) => {
       s.wall = e.target.value;
       $("#wallPhoto").hidden = s.wall !== "photo";
