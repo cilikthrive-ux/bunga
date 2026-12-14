@@ -56,10 +56,18 @@ the "Pick up here" section after each finished task.
   script, so change it in every page (index, catalogue, faq, terms, testimoni) together.
 
 ## Pick up here
+- Dec 2026 polish: collection arches now use text-free video stills (`images/arch/*.jpg`, brightened ffmpeg frames)
+  because the product photos have handwritten text at the top that the arch cut off; hairline gold inner frames,
+  Explore links, trust strip under hero (Handmade / Postage / Free pickup), sheen on moss buttons. garden.css ?v=20261214.
+  Postage date fallback in catalogue/faq is 2027-01-15, but the live date comes from the Sheet `settings` tab
+  (`preorder_until`, cell A2): the user/Nadia must change it there to 15/1/2027.
 - Order app moved to Cloudflare: https://nuhaorders.pages.dev (`nuha-app/`, project `nuhaorders`, root dir
   `nuha-app`, D1 `mikaskitchen-sync` shared because the account hit the 10-database limit). Nadia's data
   (51 orders, 18 products, 7 receipts) exported to a backup file for her to Import; old Claude app unchanged.
   Next: Nadia imports + turns on sync, then point `orders/` Home Screen page to the new app.
+- Smart features in the new app (website orders via Apps Script `doGet` + READ_KEY, AI via `api/ai`): Cloudflare
+  secrets APP_KEY/ORDERS_KEY/ORDERS_URL are set. Waiting on the user: new Code.gs version + READ_KEY script
+  property, ANTHROPIC_API_KEY secret in Cloudflare, app key typed in the app.
 - Cloudflare Pages copy: https://preciousnuha.pages.dev (project `preciousnuha`, account cilikthrive, Git-linked to
   `main`, auto-deploys on merge). preciousnuha.com stays on GitHub Pages.
 - Done: Enchanted Garden phase 1 (theme in `assets/garden.css`, new home, header + menu, catalogue collections).

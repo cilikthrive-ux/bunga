@@ -24,3 +24,8 @@ Pergi ke **Settings** dan isi **Website orders Sheet (link)** dengan link Sheet 
 ## Nota
 - Jangan susun semula atau namakan semula lajur pada baris pertama Sheet. App bergantung pada nama lajur tu.
 - Kalau awak ubah `Code.gs` selepas ni: **Deploy → Manage deployments → ✏️ → Version: New version → Deploy**. Dengan cara ni URL tak berubah.
+
+## App Nuha Orders (Cloudflare) baca order dari Sheet ni
+1. Tampal `Code.gs` terbaru, tekan 💾 **Save**.
+2. ⚙️ **Project Settings** → **Script properties** → **Add script property**: nama `READ_KEY`, nilai = kunci yang diberi.
+3. **Deploy → Manage deployments → ✏️ → Version: New version → Deploy**. URL kekal sama.
