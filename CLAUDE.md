@@ -56,6 +56,11 @@ the "Pick up here" section after each finished task.
   script, so change it in every page (index, catalogue, faq, terms, testimoni) together.
 
 ## Pick up here
+- Dec 2026 polish: collection arches now use text-free video stills (`images/arch/*.jpg`, brightened ffmpeg frames)
+  because the product photos have handwritten text at the top that the arch cut off; hairline gold inner frames,
+  Explore links, trust strip under hero (Handmade / Postage / Free pickup), sheen on moss buttons. garden.css ?v=20261214.
+  Postage date fallback in catalogue/faq is 2027-01-15, but the live date comes from the Sheet `settings` tab
+  (`preorder_until`, cell A2): the user/Nadia must change it there to 15/1/2027.
 - Order app moved to Cloudflare: https://nuhaorders.pages.dev (`nuha-app/`, project `nuhaorders`, root dir
   `nuha-app`, D1 `mikaskitchen-sync` shared because the account hit the 10-database limit). Nadia's data
   (51 orders, 18 products, 7 receipts) exported to a backup file for her to Import; old Claude app unchanged.

@@ -224,3 +224,47 @@ nav.chips a { background: var(--card); border: 1px solid var(--line); color: var
 header.topbar { max-width: none; margin: 0; text-align: left; }
 .topbar .links a { white-space: nowrap; }
 .brand span { white-space: nowrap; }
+
+/* ---------- Premium polish (Dec 2026) ---------- */
+/* Buttons: soft sheen on the moss pill */
+.btn, .pill, .g-btn { background: linear-gradient(180deg, #748a6d, var(--moss) 55%, #5f7359) !important; }
+.btn:hover, .pill:hover, .g-btn:hover { background: linear-gradient(180deg, #6a7f63, var(--moss-deep)) !important; }
+.g-btn.ghost { background: transparent !important; }
+
+/* Centred eyebrows get fine rules on both sides */
+.g-sec > .eyebrow2, .g-custom .eyebrow2 { display: flex; align-items: center; justify-content: center; gap: 12px; }
+.g-sec > .eyebrow2::before, .g-sec > .eyebrow2::after,
+.g-custom .eyebrow2::before, .g-custom .eyebrow2::after { content: ""; width: 26px; height: 1px; background: currentColor; opacity: .45; }
+
+/* Arch frames: hairline gold inner border, like a framed print */
+.g-hero .stage::after, .g-cols .arch::after {
+  content: ""; position: absolute; pointer-events: none; border: 1px solid rgba(214, 186, 140, .55);
+}
+.g-hero .stage::after { inset: 16px; border-radius: 999px 999px 10px 10px; z-index: 2; }
+.g-cols .arch { position: relative; overflow: hidden; transition: transform .35s ease, box-shadow .35s ease; }
+.g-cols .arch::after { inset: 11px; border-radius: 999px 999px 9px 9px; border-color: rgba(255, 236, 205, .5); }
+.g-cols img { aspect-ratio: 3 / 4; object-position: 50% 60%; transition: transform .6s ease; background: #2a2320; }
+.g-cols a:hover .arch { transform: translateY(-4px); box-shadow: 0 20px 36px rgba(167, 127, 118, .22); }
+.g-cols a:hover img { transform: scale(1.04); }
+.g-cols .explore {
+  display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; font-size: .7rem; letter-spacing: .16em;
+  text-transform: uppercase; font-weight: 700; color: var(--rosewood-deep); border-bottom: 1px solid rgba(167, 127, 118, .4); padding-bottom: 2px;
+}
+.g-cols .explore::after { content: "→"; letter-spacing: 0; transition: transform .25s; }
+.g-cols a:hover .explore::after { transform: translateX(3px); }
+
+/* Trust strip under the hero */
+.g-trust {
+  list-style: none; max-width: 760px; margin: 30px auto 0; padding: 16px 12px; display: grid; grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); text-align: center;
+}
+.g-trust li { padding: 2px 6px; display: grid; gap: 2px; }
+.g-trust li + li { border-left: 1px solid var(--line); }
+.g-trust b { font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: 1.15rem; color: var(--rosewood-deep); line-height: 1.1; }
+.g-trust span { font-size: .66rem; letter-spacing: .08em; color: var(--muted); line-height: 1.35; }
+
+/* Softer depth on cards */
+.g-love figure { box-shadow: 0 10px 24px rgba(167, 127, 118, .08); }
+.g-love img { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .4); }
+.letter { box-shadow: 0 22px 44px rgba(167, 127, 118, .14); }
+.g-hero .stage .tag { z-index: 3; }
